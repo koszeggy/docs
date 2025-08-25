@@ -1,0 +1,247 @@
+﻿<!DOCTYPE html ><html lang="en-US"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="shortcut icon" href="../icons/favicon.ico" /><link rel="stylesheet" href="../css/bulma.css" /><link rel="stylesheet" href="../css/font-awesome.min.css" /><link rel="stylesheet" href="../css/presentationStyle.css" /><link rel="stylesheet" href="../css/vs.min.css" /><script src="../scripts/jquery-3.5.1.min.js"></script><script src="../scripts/clipboard.min.js"></script><script src="../scripts/highlight.min.js"></script><script src="../scripts/presentationStyle.js"></script><title>AsyncHelper Class</title><meta name="Title" content="AsyncHelper" /><meta name="Help.Id" content="T:KGySoft.Threading.AsyncHelper" /><meta name="Help.ContentType" content="Reference" /><meta name="container" content="KGySoft.Threading" /><meta name="guid" content="T_KGySoft_Threading_AsyncHelper" /><meta name="Description" content="A helper class to implement CPU-bound operations with adjustable parallelization, cancellation and progress reporting, allowing a single shared implementation for both sync and async overloads where the latter can be either or (.NET Framework 4." /><meta name="tocFile" content="../toc/IDL.xml" /></head><body><div class="fixedLayout"><div id="Header" class="fixedHeader"><div class="pageHeader level mb-0 py-2 px-4"><div id="TitleContainer" class="level-left"><div class="level-item"><a target="_blank" rel="noopener noreferrer" href="https://github.com/koszeggy/KGySoft.CoreLibraries"><img alt="KGy SOFT" style="height: 64px; width: 64px;" src="../icons/logo.png" /></a></div><div id="DocumentationTitle" class="level-item">KGy SOFT Core Libraries Help</div></div><div id="LangFilterSearchContainer" class="level-right"><div class="level-item"><div class="dropdown is-hoverable"><div class="dropdown-trigger"><button class="button" aria-haspopup="true" aria-controls="dropdown-menu"><span id="CurrentLanguage"></span><span class="icon is-small"><i class="fa fa-angle-down" aria-hidden="true"></i></span></button></div><div class="dropdown-menu" role="menu"><div id="LanguageSelections" class="dropdown-content"><a class="dropdown-item languageFilterItem" data-languageId="cs">C#</a><a class="dropdown-item languageFilterItem" data-languageId="vb">VB</a><a class="dropdown-item languageFilterItem" data-languageId="cpp">C++</a><a class="dropdown-item languageFilterItem" data-languageId="fs">F#</a></div></div></div></div><div class="level-item"><form id="SearchForm" action="#" onsubmit="TransferToSearchPage(); return false;"><div class="field"><div class="control has-icons-left"><input id="SearchTerms" class="input" type="text" maxlength="200" placeholder="Search" /><span class="icon is-small is-left"><i class="fa fa-search"></i></span><button id="SearchButton" type="submit" class="is-hidden"></button></div></div></form></div></div></div></div><div class="fixedContent"><nav class="breadcrumb my-1 px-2 border-bottom" role="navigation"><ul id="TopicBreadcrumbs" /></nav><div id="ContentContainer" class="columns pl-5 pr-5 fixedContent"><div id="ShowHideTOCColumn" class="column is-hidden-tablet"><a id="ShowHideTOC">Show/Hide TOC</a></div><div id="TOCColumn" class="column is-hidden-mobile"><nav class="toc"><ul id="TableOfContents" class="toc-menu" /></nav></div><div id="Resizer" class="is-hidden"></div><div id="TopicContent" class="column content is-7"><h1>Async<wbr />Helper Class</h1><div class="summary">
+            A helper class to implement CPU-bound operations with adjustable parallelization, cancellation and progress reporting,
+            allowing a single shared implementation for both sync and async overloads where the latter can be
+            either <a href="https://learn.microsoft.com/dotnet/api/system.iasyncresult" target="_blank" rel="noopener noreferrer">IAsyncResult</a> or <a href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task" target="_blank" rel="noopener noreferrer">Task</a> (.NET Framework 4.0 and later) returning methods.
+            <div style="display: none;"><br />See the <a href="https://koszeggy.github.io/docs/corelibraries/html/T_KGySoft_Threading_AsyncHelper.htm">online help</a> for an example.</div></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Definition</h2><div id="IDBSection"><strong>Namespace:</strong> <a href="N_KGySoft_Threading.htm">KGySoft.Threading</a><br /><strong>Assembly:</strong> KGySoft.CoreLibraries (in KGySoft.CoreLibraries.dll) Version: 10.0.0<div class="codeSnippet" data-codeSnippetLanguage="cs"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">class</span> <span class="identifier">AsyncHelper</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="vb"><div class="codeHeader"><span class="codeHeaderTitle">VB</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-vb"><span class="keyword">Public</span> <span class="keyword">NotInheritable</span> <span class="keyword">Class</span> <span class="identifier">AsyncHelper</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="cpp"><div class="codeHeader"><span class="codeHeaderTitle">C++</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cpp"><span class="keyword">public</span> <span class="keyword">ref class</span> <span class="identifier">AsyncHelper</span> <span class="keyword">abstract</span> <span class="keyword">sealed</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="fs"><div class="codeHeader"><span class="codeHeaderTitle">F#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-fs">[&lt;<span class="identifier">AbstractClassAttribute</span>&gt;]
+[&lt;<span class="identifier">SealedAttribute</span>&gt;]
+<span class="keyword">type</span> <span class="identifier">AsyncHelper</span> = <span class="keyword">class</span> <span class="keyword">end</span></code></pre></div></div><dl class="inheritanceHierarchy"><dt>Inheritance</dt><dd><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <span class="selflink">AsyncHelper</span></dd></dl></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Examples</h2><div id="IDBCSection">
+            The following example demonstrates how to use the <span class="selflink">AsyncHelper</span> class to create sync/async versions of a method
+            sharing the common implementation in a single method.
+            <div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-C#">#nullable enable
+
+using System;
+using System.Threading;
+using System.Threading.Tasks;
+
+using KGySoft;
+using KGySoft.CoreLibraries;
+using KGySoft.Reflection;
+using KGySoft.Security.Cryptography;
+using KGySoft.Threading;
+
+public static class Example
+{
+    // The sync version. This method is blocking, cannot be canceled, does not report progress and auto adjusts parallelization.
+    public static double[] GenerateRandomValues(int count, double min, double max)
+    {
+        ValidateArguments(count, min, max);
+
+        // Just to demonstrate some immediate return (which is quite trivial in this overload).
+        if (count == 0)
+            return Reflector.EmptyArray&lt;double&gt;(); // same as Array.Empty but available also for older targets
+
+        // The actual processing is called directly from this overload with DefaultContext. The result is never null from here.
+        return DoGenerateRandomValues(AsyncHelper.DefaultContext, count, min, max)!;
+    }
+
+    // Another sync overload. This is still blocking but allows cancellation, reporting progress and adjusting parallelization.
+    // The result can be null if the operation is canceled and config.ThrowIfCanceled was false.
+    public static double[]? GenerateRandomValues(int count, double min, double max, ParallelConfig? config)
+    {
+        ValidateArguments(count, min, max);
+
+        // For immediate return use AsyncHelper.FromResult, which handles throwing possible OperationCanceledException
+        // or returning null if config.ThrowIfCanceled was false. For void methods use AsyncHelper.HandleCompleted instead.
+        if (count == 0)
+            return AsyncHelper.FromResult(Reflector.EmptyArray&lt;double&gt;(), config);
+
+        // Even though this is a synchronous call, use AsyncHelper to take care of the context and handle cancellation.
+        return AsyncHelper.DoOperationSynchronously(context =&gt; DoGenerateRandomValues(context, count, min, max), config);
+    }
+
+    // The Task-returning version. Requires .NET Framework 4.0 or later and can be awaited in .NET Framework 4.5 or later.
+    public static Task&lt;double[]?&gt; GenerateRandomValuesAsync(int count, double min, double max, TaskConfig? asyncConfig = null)
+    {
+        ValidateArguments(count, min, max);
+
+        // Use AsyncHelper.FromResult for immediate return. It handles asyncConfig.ThrowIfCanceled properly.
+        // To return a Task without a result use AsyncHelper.FromCompleted instead.
+        if (count == 0)
+            return AsyncHelper.FromResult(Reflector.EmptyArray&lt;double&gt;(), asyncConfig);
+
+        // The actual processing for Task returning async methods.
+        return AsyncHelper.DoOperationAsync(context =&gt; DoGenerateRandomValues(context, count, min, max), asyncConfig);
+    }
+
+    // The old-style Begin/End methods that work even in .NET Framework 3.5. Can be omitted if not needed.
+    public static IAsyncResult BeginGenerateRandomValues(int count, double min, double max, AsyncConfig? asyncConfig = null)
+    {
+        ValidateArguments(count, min, max);
+
+        // Use AsyncHelper.FromResult for immediate return. It handles asyncConfig.ThrowIfCanceled and
+        // sets IAsyncResult.CompletedSynchronously. Use AsyncHelper.FromCompleted if the End method has no return value.
+        if (count == 0)
+            return AsyncHelper.FromResult(Reflector.EmptyArray&lt;double&gt;(), asyncConfig);
+
+        // The actual processing for IAsyncResult returning async methods.
+        return AsyncHelper.BeginOperation(context =&gt; DoGenerateRandomValues(context, count, min, max), asyncConfig);
+    }
+
+    // Note that the name of "BeginGenerateRandomValues" is explicitly specified here.
+    // Older compilers need it also for AsyncContext.BeginOperation.
+    public static double[]? EndGenerateRandomValues(IAsyncResult asyncResult)
+        =&gt; AsyncHelper.EndOperation&lt;double[]?&gt;(asyncResult, nameof(BeginGenerateRandomValues));
+
+    // The method of the actual processing has the same parameters as the sync version after an IAsyncContext parameter.
+    // The result can be null if the operation is canceled (but see also the next comment)
+    private static double[]? DoGenerateRandomValues(IAsyncContext context, int count, double min, double max)
+    {
+        // Not throwing OperationCanceledException explicitly: it will be thrown by the caller
+        // if the asyncConfig.ThrowIfCanceled was true in the async overloads.
+        // Actually we could call context.ThrowIfCancellationRequested() that would be caught conditionally by the caller
+        // but use that only if really needed because using exceptions as control flow is really ineffective.
+        if (context.IsCancellationRequested)
+            return null;
+
+        // New progress without max value: in a UI this can be displayed with some indeterminate progress bar/circle
+        context.Progress?.New("Initializing");
+        Thread.Sleep(100); // imitating some really slow initialization, blocking the current thread
+        var result = new double[count];
+        using var rnd = new SecureRandom(); // just because it's slow
+
+        // We should periodically check after longer steps whether the processing has already been canceled
+        if (context.IsCancellationRequested)
+            return null;
+
+        // Possible shortcut: ParallelHelper has a For overload that can accept an already created context from
+        // implementations like this one. It will call IAsyncProgress.New and IAsyncProgress.Increment implicitly.
+        ParallelHelper.For(context, "Generating values", 0, count,
+            body: i =&gt; result[i] = rnd.NextDouble(min, max, FloatScale.ForceLogarithmic)); // some slow number generation
+
+        // Actually the previous ParallelHelper.For call returns false if the operation was canceled
+        if (context.IsCancellationRequested)
+            return null;
+
+        // Alternative version with Parallel.For (only in .NET Framework 4.0 and above)
+        context.Progress?.New("Generating values (alternative way)", maximumValue: count);
+        Parallel.For(0, count,
+            // for auto-adjusting parallelism ParallelOptions strictly requires -1, whereas context allows &lt;= 0
+            new ParallelOptions { MaxDegreeOfParallelism = context.MaxDegreeOfParallelism &lt;= 0 ? -1 : context.MaxDegreeOfParallelism },
+            (i, state) =&gt;
+            {
+                // Breaking the loop on cancellation. Note that we did not set a CancellationToken in ParallelOptions
+                // because if context comes from the .NET Framework 3.5-compatible Begin method it cannot even have any.
+                // But if you really need a CancellationToken you can pass one to asyncConfig.State from the caller.
+                if (context.IsCancellationRequested)
+                {
+                    state.Stop();
+                    return;
+                }
+
+                result[i] = rnd.NextDouble(min, max, FloatScale.ForceLogarithmic);
+                context.Progress?.Increment();
+            });
+
+        return context.IsCancellationRequested ? null : result;
+    }
+
+    private static void ValidateArguments(int count, double min, double max)
+    {
+        if (count &lt; 0)
+            throw new ArgumentOutOfRangeException(nameof(count), PublicResources.ArgumentMustBeGreaterThanOrEqualTo(0));
+        if (Double.IsNaN(min))
+            throw new ArgumentOutOfRangeException(nameof(min), PublicResources.ArgumentOutOfRange);
+        if (Double.IsNaN(max))
+            throw new ArgumentOutOfRangeException(nameof(max), PublicResources.ArgumentOutOfRange);
+        if (max &lt; min)
+            throw new ArgumentException(PublicResources.MaxValueLessThanMinValue);
+    }
+}</code></pre></div></div></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Properties</h2><div id="IDHEASection"><table id="PropertyList" class="table is-hoverable"><tr><td><a href="P_KGySoft_Threading_AsyncHelper_DefaultContext.htm">DefaultContext</a></td><td>
+            Gets a default context for non-async operations that allows to set the number of threads automatically, does not support reporting progress, and is not cancellable.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="P_KGySoft_Threading_AsyncHelper_SingleThreadContext.htm">SingleThreadContext</a></td><td>
+            Gets a predefined context for non-async operations that forces to run a possibly parallel algorithm on a single thread, does not support reporting progress, and is not cancellable.
+            It actually returns a <a href="T_KGySoft_Threading_SimpleContext.htm">SimpleContext</a> instance.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details about using <a href="T_KGySoft_Threading_IAsyncContext.htm">IAsyncContext</a>.
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Methods</h2><div id="IDGEASection"><table id="MethodList" class="table is-hoverable"><tr><td><a href="M_KGySoft_Threading_AsyncHelper_BeginOperation.htm">BeginOperation(Action<span id="LSTE1173BC0_0" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>IAsyncContext<span id="LSTE1173BC0_1" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, AsyncConfig, String)</a></td><td>
+            Exposes the specified <span class="parameter">operation</span> with no return value as an <a href="https://learn.microsoft.com/dotnet/api/system.iasyncresult" target="_blank" rel="noopener noreferrer">IAsyncResult</a>-returning async operation.
+            The operation can be completed by calling the <a href="M_KGySoft_Threading_AsyncHelper_EndOperation.htm">EndOperation</a> method.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_BeginOperation__1.htm">BeginOperation<span id="LSTE1173BC0_2" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_3" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(Func<span id="LSTE1173BC0_4" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>IAsyncContext, TResult<span id="LSTE1173BC0_5" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, AsyncConfig, String)</a></td><td>
+            Exposes the specified <span class="parameter">operation</span> with a return value as an <a href="https://learn.microsoft.com/dotnet/api/system.iasyncresult" target="_blank" rel="noopener noreferrer">IAsyncResult</a>-returning async operation.
+            To obtain the result the <a href="M_KGySoft_Threading_AsyncHelper_EndOperation__1.htm">EndOperation</a> method must be called.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_BeginOperation__1_1.htm">BeginOperation<span id="LSTE1173BC0_6" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_7" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(Func<span id="LSTE1173BC0_8" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>IAsyncContext, TResult<span id="LSTE1173BC0_9" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, TResult, AsyncConfig, String)</a></td><td>
+            Exposes the specified <span class="parameter">operation</span> with a return value as an <a href="https://learn.microsoft.com/dotnet/api/system.iasyncresult" target="_blank" rel="noopener noreferrer">IAsyncResult</a>-returning async operation.
+            To obtain the result the <a href="M_KGySoft_Threading_AsyncHelper_EndOperation__1.htm">EndOperation</a> method must be called.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_DoOperationAsync.htm">DoOperationAsync(Action<span id="LSTE1173BC0_10" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>IAsyncContext<span id="LSTE1173BC0_11" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, TaskConfig)</a></td><td>
+            Executes the specified <span class="parameter">operation</span> asynchronously.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_DoOperationAsync__1.htm">DoOperationAsync<span id="LSTE1173BC0_12" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_13" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(Func<span id="LSTE1173BC0_14" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>IAsyncContext, TResult<span id="LSTE1173BC0_15" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, TaskConfig)</a></td><td>
+            Executes the specified <span class="parameter">operation</span> asynchronously.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_DoOperationAsync__1_1.htm">DoOperationAsync<span id="LSTE1173BC0_16" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_17" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(Func<span id="LSTE1173BC0_18" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>IAsyncContext, TResult<span id="LSTE1173BC0_19" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, TResult, TaskConfig)</a></td><td>
+            Executes the specified <span class="parameter">operation</span> asynchronously.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_DoOperationSynchronously.htm">DoOperationSynchronously(Action<span id="LSTE1173BC0_20" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>IAsyncContext<span id="LSTE1173BC0_21" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, ParallelConfig)</a></td><td>
+            Executes the specified <span class="parameter">operation</span> synchronously, in which some sub-operations may run in parallel.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_DoOperationSynchronously__1.htm">DoOperationSynchronously<span id="LSTE1173BC0_22" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_23" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(Func<span id="LSTE1173BC0_24" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>IAsyncContext, TResult<span id="LSTE1173BC0_25" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, ParallelConfig)</a></td><td>
+            Executes the specified <span class="parameter">operation</span> synchronously, in which some sub-operations may run in parallel.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_DoOperationSynchronously__1_1.htm">DoOperationSynchronously<span id="LSTE1173BC0_26" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_27" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(Func<span id="LSTE1173BC0_28" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>IAsyncContext, TResult<span id="LSTE1173BC0_29" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, TResult, ParallelConfig)</a></td><td>
+            Executes the specified <span class="parameter">operation</span> synchronously, in which some sub-operations may run in parallel.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_EndOperation.htm">EndOperation(IAsyncResult, String)</a></td><td>
+            Waits for the completion of an operation started by a corresponding <a href="M_KGySoft_Threading_AsyncHelper_BeginOperation.htm">BeginOperation</a>,
+            <a href="M_KGySoft_Threading_AsyncHelper_FromResult__1_3.htm">FromResult</a> or <a href="M_KGySoft_Threading_AsyncHelper_FromCompleted.htm">FromCompleted</a> call.
+            If the operation is still running, then this method blocks the caller and waits for the completion.
+            The possibly occurred exceptions are also thrown then this method is called.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_EndOperation__1.htm">EndOperation<span id="LSTE1173BC0_30" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_31" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(IAsyncResult, String)</a></td><td>
+            Waits for the completion of an operation started by a corresponding <a href="M_KGySoft_Threading_AsyncHelper_BeginOperation__1_1.htm">BeginOperation</a>
+            or <a href="M_KGySoft_Threading_AsyncHelper_FromResult__1_3.htm">FromResult</a> call.
+            If the operation is still running, then this method blocks the caller and waits for the completion.
+            The possibly occurred exceptions are also thrown then this method is called.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_FromCompleted_1.htm">FromCompleted(TaskConfig)</a></td><td>
+            Returns a task that represents an already completed operation without a result.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            The example uses the similarly working <a href="M_KGySoft_Threading_AsyncHelper_FromResult__1_2.htm">FromResult</a> method.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_FromCompleted.htm">FromCompleted(AsyncConfig, String)</a></td><td>
+            Returns an <a href="https://learn.microsoft.com/dotnet/api/system.iasyncresult" target="_blank" rel="noopener noreferrer">IAsyncResult</a> instance that represents an already completed operation without a result.
+            The <a href="M_KGySoft_Threading_AsyncHelper_EndOperation.htm">EndOperation</a> method still must be called with the result of this method.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            The example uses the similarly working <a href="M_KGySoft_Threading_AsyncHelper_FromResult__1.htm">FromResult</a> method.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_FromResult__1_1.htm">FromResult<span id="LSTE1173BC0_32" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_33" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TResult, ParallelConfig)</a></td><td>
+            This method can be used to immediately return from a synchronous operation that has a return value.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_FromResult__1_2.htm">FromResult<span id="LSTE1173BC0_34" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_35" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TResult, TaskConfig)</a></td><td>
+            Returns a task that represents an already completed operation with a result.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_FromResult__1_4.htm">FromResult<span id="LSTE1173BC0_36" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_37" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TResult, TResult, ParallelConfig)</a></td><td>
+            This method can be used to immediately return from a synchronous operation that has a return value.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_FromResult__1.htm">FromResult<span id="LSTE1173BC0_38" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_39" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TResult, AsyncConfig, String)</a></td><td>
+            Returns an <a href="https://learn.microsoft.com/dotnet/api/system.iasyncresult" target="_blank" rel="noopener noreferrer">IAsyncResult</a> instance that represents an already completed operation with a result.
+            To obtain the result the <a href="M_KGySoft_Threading_AsyncHelper_EndOperation__1.htm">EndOperation</a> method must be called.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_FromResult__1_5.htm">FromResult<span id="LSTE1173BC0_40" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_41" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TResult, TResult, TaskConfig)</a></td><td>
+            Returns a task that represents an already completed operation with a result.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_FromResult__1_3.htm">FromResult<span id="LSTE1173BC0_42" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TResult<span id="LSTE1173BC0_43" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TResult, TResult, AsyncConfig, String)</a></td><td>
+            Returns an <a href="https://learn.microsoft.com/dotnet/api/system.iasyncresult" target="_blank" rel="noopener noreferrer">IAsyncResult</a> instance that represents an already completed operation with a result.
+            To obtain the result the <a href="M_KGySoft_Threading_AsyncHelper_EndOperation__1.htm">EndOperation</a> method must be called.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            </td></tr><tr><td><a href="M_KGySoft_Threading_AsyncHelper_HandleCompleted.htm">HandleCompleted</a></td><td>
+            This method can be used to immediately finish a synchronous operation that does not have a return value.
+            <br />See the <strong>Examples</strong> section of the <span class="selflink">AsyncHelper</span> class for details.
+            The example uses the similarly working <a href="M_KGySoft_Threading_AsyncHelper_FromResult__1_1.htm">FromResult</a> method.
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>See Also</h2><div id="seeAlsoSection"><h4>Reference</h4><div><a href="N_KGySoft_Threading.htm">KGySoft.Threading Namespace</a></div></div></div><div id="InThisArticleColumn" class="column is-hidden-mobile"><nav class="menu sticky is-hidden"><p class="menu-label"><strong>In This Article</strong></p><ul id="InThisArticleMenu" class="menu-list"><li><a class="quickLink">Definition</a></li><li><a class="quickLink">Examples</a></li><li><a class="quickLink">Properties</a></li><li><a class="quickLink">Methods</a></li><li><a class="quickLink">See Also</a></li></ul></nav></div></div></div><footer id="PageFooter" class="footer border-top py-3 fixedFooter"><div class="columns"><div id="FooterContent" class="column">Find the complete KGy SOFT Libraries documentation at the <a href="https://github.com/koszeggy/docs" target="_blank">KGy SOFT Docs</a> page.
+<br />GitHub Repository: <a href="https://github.com/koszeggy/KGySoft.CoreLibraries" target="_blank">https://github.com/koszeggy/KGySoft.CoreLibraries</a>
+<br />NuGet: <a href="https://www.nuget.org/packages/KGySoft.CoreLibraries" target="_blank">https://www.nuget.org/packages/KGySoft.CoreLibraries</a><p>Copyright © KGy SOFT. All rights reserved.</p> 
+				</div></div></footer></div><script>$(function(){
+SetDefaultLanguage("cs");
+LoadTocFile(null, null);
+InitializeQuickLinks();
+
+$(".toggleSection" ).click(function () {
+    SectionExpandCollapse(this);
+});
+
+$(".toggleSection").keypress(function () {
+    SectionExpandCollapseCheckKey(this, event)
+});
+hljs.highlightAll();
+});</script></body></html>

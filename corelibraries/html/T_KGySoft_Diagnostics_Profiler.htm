@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html ><html lang="en-US"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="shortcut icon" href="../icons/favicon.ico" /><link rel="stylesheet" href="../css/bulma.css" /><link rel="stylesheet" href="../css/font-awesome.min.css" /><link rel="stylesheet" href="../css/presentationStyle.css" /><link rel="stylesheet" href="../css/vs.min.css" /><script src="../scripts/jquery-3.5.1.min.js"></script><script src="../scripts/clipboard.min.js"></script><script src="../scripts/highlight.min.js"></script><script src="../scripts/presentationStyle.js"></script><title>Profiler Class</title><meta name="Title" content="Profiler" /><meta name="Help.Id" content="T:KGySoft.Diagnostics.Profiler" /><meta name="Help.ContentType" content="Reference" /><meta name="container" content="KGySoft.Diagnostics" /><meta name="guid" content="T_KGySoft_Diagnostics_Profiler" /><meta name="Description" content="Provides members for performance monitoring. See the online help for an example with images." /><meta name="tocFile" content="../toc/IDF.xml" /></head><body><div class="fixedLayout"><div id="Header" class="fixedHeader"><div class="pageHeader level mb-0 py-2 px-4"><div id="TitleContainer" class="level-left"><div class="level-item"><a target="_blank" rel="noopener noreferrer" href="https://github.com/koszeggy/KGySoft.CoreLibraries"><img alt="KGy SOFT" style="height: 64px; width: 64px;" src="../icons/logo.png" /></a></div><div id="DocumentationTitle" class="level-item">KGy SOFT Core Libraries Help</div></div><div id="LangFilterSearchContainer" class="level-right"><div class="level-item"><div class="dropdown is-hoverable"><div class="dropdown-trigger"><button class="button" aria-haspopup="true" aria-controls="dropdown-menu"><span id="CurrentLanguage"></span><span class="icon is-small"><i class="fa fa-angle-down" aria-hidden="true"></i></span></button></div><div class="dropdown-menu" role="menu"><div id="LanguageSelections" class="dropdown-content"><a class="dropdown-item languageFilterItem" data-languageId="cs">C#</a><a class="dropdown-item languageFilterItem" data-languageId="vb">VB</a><a class="dropdown-item languageFilterItem" data-languageId="cpp">C++</a><a class="dropdown-item languageFilterItem" data-languageId="fs">F#</a></div></div></div></div><div class="level-item"><form id="SearchForm" action="#" onsubmit="TransferToSearchPage(); return false;"><div class="field"><div class="control has-icons-left"><input id="SearchTerms" class="input" type="text" maxlength="200" placeholder="Search" /><span class="icon is-small is-left"><i class="fa fa-search"></i></span><button id="SearchButton" type="submit" class="is-hidden"></button></div></div></form></div></div></div></div><div class="fixedContent"><nav class="breadcrumb my-1 px-2 border-bottom" role="navigation"><ul id="TopicBreadcrumbs" /></nav><div id="ContentContainer" class="columns pl-5 pr-5 fixedContent"><div id="ShowHideTOCColumn" class="column is-hidden-tablet"><a id="ShowHideTOC">Show/Hide TOC</a></div><div id="TOCColumn" class="column is-hidden-mobile"><nav class="toc"><ul id="TableOfContents" class="toc-menu" /></nav></div><div id="Resizer" class="is-hidden"></div><div id="TopicContent" class="column content is-7"><h1>Profiler Class</h1><div class="summary">
+             Provides members for performance monitoring.
+             <div style="display: none;"><br />See the <a href="https://koszeggy.github.io/docs/corelibraries/html/T_KGySoft_Diagnostics_Profiler.htm">online help</a> for an example with images.</div></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Definition</h2><div id="IDBSection"><strong>Namespace:</strong> <a href="N_KGySoft_Diagnostics.htm">KGySoft.Diagnostics</a><br /><strong>Assembly:</strong> KGySoft.CoreLibraries (in KGySoft.CoreLibraries.dll) Version: 10.0.0<div class="codeSnippet" data-codeSnippetLanguage="cs"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">class</span> <span class="identifier">Profiler</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="vb"><div class="codeHeader"><span class="codeHeaderTitle">VB</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-vb"><span class="keyword">Public</span> <span class="keyword">NotInheritable</span> <span class="keyword">Class</span> <span class="identifier">Profiler</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="cpp"><div class="codeHeader"><span class="codeHeaderTitle">C++</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cpp"><span class="keyword">public</span> <span class="keyword">ref class</span> <span class="identifier">Profiler</span> <span class="keyword">abstract</span> <span class="keyword">sealed</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="fs"><div class="codeHeader"><span class="codeHeaderTitle">F#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-fs">[&lt;<span class="identifier">AbstractClassAttribute</span>&gt;]
+[&lt;<span class="identifier">SealedAttribute</span>&gt;]
+<span class="keyword">type</span> <span class="identifier">Profiler</span> = <span class="keyword">class</span> <span class="keyword">end</span></code></pre></div></div><dl class="inheritanceHierarchy"><dt>Inheritance</dt><dd><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <span class="selflink">Profiler</span></dd></dl></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Remarks</h2><div id="IDBCSection"><p>The <span class="selflink">Profiler</span> class can be used to place measurement sections into the code. The results can be accessed either directly
+             by the <a href="M_KGySoft_Diagnostics_Profiler_GetMeasurementResults_1.htm">GetMeasurementResults</a> method or when the <a href="P_KGySoft_Diagnostics_Profiler_AutoSaveResults.htm">AutoSaveResults</a> property is <span class="keyword"><span id="LST33FAC1F0_0" data-languageSpecificText="vb=True|nu=true"></span></span>,
+             then the results will be dumped into an .XML file into a folder designated by the <a href="P_KGySoft_Diagnostics_Profiler_ProfilerDirectory.htm">ProfilerDirectory</a> property.</p><p>The profiling can be turned on and off globally by the <a href="P_KGySoft_Diagnostics_Profiler_Enabled.htm">Enabled</a> property.</p><article class="message is-info"><div class="message-header"><p><span class="icon"><i class="fa fa-info-circle"></i></span>  Note</p></div><div class="message-body">It is recommended to measure performance with <span class="code">Release</span> builds.</div></article></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Examples</h2><div id="IDCCSection">
+             The following example demonstrates how to place measurement sections into the code:
+             <article class="message is-info"><div class="message-header"><p><span class="icon"><i class="fa fa-info-circle"></i></span>  Tip</p></div><div class="message-body">Try also <a href="https://dotnetfiddle.net/BuuisW" target="_blank">online</a>.</div></article><div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-C#">using System;
+using System.Threading;
+using KGySoft.Diagnostics;
+
+class Example
+{
+    static void Main(string[] args)
+    {
+        Profiler.Enabled = true; // set false to turn off profiling
+        Profiler.AutoSaveResults = true; // if true a result .XML file is saved on exit
+
+        // put the measurement into a using block. You can specify a category and operation name.
+        using (Profiler.Measure(nameof(Example), $"{nameof(Main)} total"))
+        {
+            for (int i = 0; i &lt; 10; i++)
+            {
+                using (Profiler.Measure(nameof(Example), $"{nameof(Main)}/1 iteration"))
+                {
+                    DoSmallTask();
+                    DoBigTask();
+                }
+            }
+        }
+
+        // if Profiler.AutoSaveResults is false you might want to check the results here: Profiler.GetMeasurementResults(nameof(Example));
+    }
+
+    private static void DoSmallTask()
+    {
+        using (Profiler.Measure(nameof(Example), nameof(DoSmallTask)))
+            Console.WriteLine(nameof(DoSmallTask));
+    }
+
+    private static void DoBigTask()
+    {
+        using (Profiler.Measure(nameof(Example), nameof(DoBigTask)))
+        {
+            for (int i = 0; i &lt; 5; i++)
+            {
+                Thread.Sleep(10);
+                DoSmallTask();
+            }
+        }
+    }
+}</code></pre></div></div>
+             As a result, in the folder of the application a new <span class="code">Profiler</span> folder has been created with a file named something like <span class="code">[time stamp]_ConsoleApp1.exe.xml</span>
+             with a similar content to the following:
+             <div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">XML</span><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-XML">&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;ProfilerResult&gt;
+  &lt;item Category = "Example" Operation="Main total" NumberOfCalls="1" FirstCall="00:00:00.5500736" TotalTime="00:00:00.5500736" AverageCallTime="00:00:00.5500736" /&gt;
+  &lt;item Category = "Example" Operation="Main/1 iteration" NumberOfCalls="10" FirstCall="00:00:00.0555439" TotalTime="00:00:00.5500554" AverageCallTime="00:00:00.0550055" /&gt;
+  &lt;item Category = "Example" Operation="DoSmallTask" NumberOfCalls="60" FirstCall="00:00:00.0005378" TotalTime="00:00:00.0124114" AverageCallTime="00:00:00.0002068" /&gt;
+  &lt;item Category = "Example" Operation="DoBigTask" NumberOfCalls="10" FirstCall="00:00:00.0546513" TotalTime="00:00:00.5455339" AverageCallTime="00:00:00.0545533" /&gt;
+&lt;/ProfilerResult&gt;</code></pre></div></div>
+             You can open the result even in Microsoft Excel as a table, which allows you to filter and sort the results easily:
+             <br /><img src="../Help/Images/ProfilerResults.png" alt="The Profiler results opened in Microsoft Excel." /></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Properties</h2><div id="IDEEASection"><table id="PropertyList" class="table is-hoverable"><tr><td><a href="P_KGySoft_Diagnostics_Profiler_AutoSaveResults.htm">AutoSaveResults</a></td><td>
+            Gets or sets whether results are automatically saved into the directory determined by the <a href="P_KGySoft_Diagnostics_Profiler_ProfilerDirectory.htm">ProfilerDirectory</a> property.
+            <br />Default value: <span class="keyword"><span id="LST33FAC1F0_1" data-languageSpecificText="vb=True|nu=true"></span></span></td></tr><tr><td><a href="P_KGySoft_Diagnostics_Profiler_Enabled.htm">Enabled</a></td><td>
+            Gets or sets whether profiling is enabled.
+            <br />Default value: <span class="keyword"><span id="LST33FAC1F0_2" data-languageSpecificText="vb=True|nu=true"></span></span></td></tr><tr><td><a href="P_KGySoft_Diagnostics_Profiler_ProfilerDirectory.htm">ProfilerDirectory</a></td><td>
+            Gets or sets the output folder of the profiler. When <span class="keyword"><span id="LST33FAC1F0_3" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span> or empty value is assigned,
+            sets the <span class="code">Profiler</span> subdirectory of the executing assembly.
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Methods</h2><div id="IDAEASection"><table id="MethodList" class="table is-hoverable"><tr><td><a href="M_KGySoft_Diagnostics_Profiler_GetMeasurementResult.htm">GetMeasurementResult</a></td><td>
+            Gets a measurement result as an <a href="T_KGySoft_Diagnostics_IMeasureItem.htm">IMeasureItem</a> instance, or <span class="keyword"><span id="LST33FAC1F0_4" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>, if the
+            measurement result is not found with the given <span class="parameter">category</span> and <span class="parameter">operation</span>.
+            </td></tr><tr><td><a href="M_KGySoft_Diagnostics_Profiler_GetMeasurementResults.htm">GetMeasurementResults<span id="LST33FAC1F0_5" data-languageSpecificText="cs=()|vb=|cpp=()|nu=()|fs=()"></span></a></td><td>
+            Gets the measurement results so far.
+            </td></tr><tr><td><a href="M_KGySoft_Diagnostics_Profiler_GetMeasurementResults_1.htm">GetMeasurementResults(String)</a></td><td>
+            Gets the measurement results of the given <span class="parameter">category</span> so far.
+            </td></tr><tr><td><a href="M_KGySoft_Diagnostics_Profiler_Measure.htm">Measure</a></td><td>
+            If <a href="P_KGySoft_Diagnostics_Profiler_Enabled.htm">Enabled</a> is <span class="keyword"><span id="LST33FAC1F0_6" data-languageSpecificText="vb=True|nu=true"></span></span>, starts a profiling measure. Use in <span class="keyword">using</span> block.
+            </td></tr><tr><td><a href="M_KGySoft_Diagnostics_Profiler_Reset.htm">Reset</a></td><td>
+            Resets the profiler results. Every measurement performed earlier will be lost.
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>See Also</h2><div id="seeAlsoSection"><h4>Reference</h4><div><a href="N_KGySoft_Diagnostics.htm">KGySoft.Diagnostics Namespace</a></div></div></div><div id="InThisArticleColumn" class="column is-hidden-mobile"><nav class="menu sticky is-hidden"><p class="menu-label"><strong>In This Article</strong></p><ul id="InThisArticleMenu" class="menu-list"><li><a class="quickLink">Definition</a></li><li><a class="quickLink">Remarks</a></li><li><a class="quickLink">Examples</a></li><li><a class="quickLink">Properties</a></li><li><a class="quickLink">Methods</a></li><li><a class="quickLink">See Also</a></li></ul></nav></div></div></div><footer id="PageFooter" class="footer border-top py-3 fixedFooter"><div class="columns"><div id="FooterContent" class="column">Find the complete KGy SOFT Libraries documentation at the <a href="https://github.com/koszeggy/docs" target="_blank">KGy SOFT Docs</a> page.
+<br />GitHub Repository: <a href="https://github.com/koszeggy/KGySoft.CoreLibraries" target="_blank">https://github.com/koszeggy/KGySoft.CoreLibraries</a>
+<br />NuGet: <a href="https://www.nuget.org/packages/KGySoft.CoreLibraries" target="_blank">https://www.nuget.org/packages/KGySoft.CoreLibraries</a><p>Copyright © KGy SOFT. All rights reserved.</p> 
+				</div></div></footer></div><script>$(function(){
+SetDefaultLanguage("cs");
+LoadTocFile(null, null);
+InitializeQuickLinks();
+
+$(".toggleSection" ).click(function () {
+    SectionExpandCollapse(this);
+});
+
+$(".toggleSection").keypress(function () {
+    SectionExpandCollapseCheckKey(this, event)
+});
+hljs.highlightAll();
+});</script></body></html>

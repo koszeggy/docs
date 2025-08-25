@@ -1,0 +1,219 @@
+﻿<!DOCTYPE html ><html lang="en-US"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="shortcut icon" href="../icons/favicon.ico" /><link rel="stylesheet" href="../css/bulma.css" /><link rel="stylesheet" href="../css/font-awesome.min.css" /><link rel="stylesheet" href="../css/presentationStyle.css" /><link rel="stylesheet" href="../css/vs.min.css" /><script src="../scripts/jquery-3.5.1.min.js"></script><script src="../scripts/clipboard.min.js"></script><script src="../scripts/highlight.min.js"></script><script src="../scripts/presentationStyle.js"></script><title>PropertyAccessor Class</title><meta name="Title" content="PropertyAccessor" /><meta name="Help.Id" content="T:KGySoft.Reflection.PropertyAccessor" /><meta name="Help.ContentType" content="Reference" /><meta name="container" content="KGySoft.Reflection" /><meta name="guid" content="T_KGySoft_Reflection_PropertyAccessor" /><meta name="Description" content="Provides an efficient way for setting and getting property values via dynamically created delegates. See the online help for an example." /><meta name="tocFile" content="../toc/IDG.xml" /></head><body><div class="fixedLayout"><div id="Header" class="fixedHeader"><div class="pageHeader level mb-0 py-2 px-4"><div id="TitleContainer" class="level-left"><div class="level-item"><a target="_blank" rel="noopener noreferrer" href="https://github.com/koszeggy/KGySoft.CoreLibraries"><img alt="KGy SOFT" style="height: 64px; width: 64px;" src="../icons/logo.png" /></a></div><div id="DocumentationTitle" class="level-item">KGy SOFT Core Libraries Help</div></div><div id="LangFilterSearchContainer" class="level-right"><div class="level-item"><div class="dropdown is-hoverable"><div class="dropdown-trigger"><button class="button" aria-haspopup="true" aria-controls="dropdown-menu"><span id="CurrentLanguage"></span><span class="icon is-small"><i class="fa fa-angle-down" aria-hidden="true"></i></span></button></div><div class="dropdown-menu" role="menu"><div id="LanguageSelections" class="dropdown-content"><a class="dropdown-item languageFilterItem" data-languageId="cs">C#</a><a class="dropdown-item languageFilterItem" data-languageId="vb">VB</a><a class="dropdown-item languageFilterItem" data-languageId="cpp">C++</a><a class="dropdown-item languageFilterItem" data-languageId="fs">F#</a></div></div></div></div><div class="level-item"><form id="SearchForm" action="#" onsubmit="TransferToSearchPage(); return false;"><div class="field"><div class="control has-icons-left"><input id="SearchTerms" class="input" type="text" maxlength="200" placeholder="Search" /><span class="icon is-small is-left"><i class="fa fa-search"></i></span><button id="SearchButton" type="submit" class="is-hidden"></button></div></div></form></div></div></div></div><div class="fixedContent"><nav class="breadcrumb my-1 px-2 border-bottom" role="navigation"><ul id="TopicBreadcrumbs" /></nav><div id="ContentContainer" class="columns pl-5 pr-5 fixedContent"><div id="ShowHideTOCColumn" class="column is-hidden-tablet"><a id="ShowHideTOC">Show/Hide TOC</a></div><div id="TOCColumn" class="column is-hidden-mobile"><nav class="toc"><ul id="TableOfContents" class="toc-menu" /></nav></div><div id="Resizer" class="is-hidden"></div><div id="TopicContent" class="column content is-7"><h1>Property<wbr />Accessor Class</h1><div class="summary">
+            Provides an efficient way for setting and getting property values via dynamically created delegates.
+            <div style="display: none;"><br />See the <a href="https://koszeggy.github.io/docs/corelibraries/html/T_KGySoft_Reflection_PropertyAccessor.htm">online help</a> for an example.</div></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Definition</h2><div id="IDBSection"><strong>Namespace:</strong> <a href="N_KGySoft_Reflection.htm">KGySoft.Reflection</a><br /><strong>Assembly:</strong> KGySoft.CoreLibraries (in KGySoft.CoreLibraries.dll) Version: 10.0.0<div class="codeSnippet" data-codeSnippetLanguage="cs"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">abstract</span> <span class="keyword">class</span> <span class="identifier">PropertyAccessor</span> : <span class="identifier">MemberAccessor</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="vb"><div class="codeHeader"><span class="codeHeaderTitle">VB</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-vb"><span class="keyword">Public</span> <span class="keyword">MustInherit</span> <span class="keyword">Class</span> <span class="identifier">PropertyAccessor</span>
+	<span class="keyword">Inherits</span> <span class="identifier">MemberAccessor</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="cpp"><div class="codeHeader"><span class="codeHeaderTitle">C++</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cpp"><span class="keyword">public</span> <span class="keyword">ref class</span> <span class="identifier">PropertyAccessor</span> <span class="keyword">abstract</span> : <span class="keyword">public</span> <span class="identifier">MemberAccessor</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="fs"><div class="codeHeader"><span class="codeHeaderTitle">F#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-fs">[&lt;<span class="identifier">AbstractClassAttribute</span>&gt;]
+<span class="keyword">type</span> <span class="identifier">PropertyAccessor</span> = 
+    <span class="keyword">class</span>
+        <span class="keyword">inherit</span> <span class="identifier">MemberAccessor</span>
+    <span class="keyword">end</span></code></pre></div></div><dl class="inheritanceHierarchy"><dt>Inheritance</dt><dd><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <a href="T_KGySoft_Reflection_MemberAccessor.htm">MemberAccessor</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <span class="selflink">PropertyAccessor</span></dd></dl></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Remarks</h2><div id="IDBCSection"><p>You can obtain a <span class="selflink">PropertyAccessor</span> instance by the static <a href="M_KGySoft_Reflection_PropertyAccessor_GetAccessor.htm">GetAccessor</a> method.</p><p>The <a href="M_KGySoft_Reflection_PropertyAccessor_Get_2.htm">Get(Object, <span id="LST5C828EFE_0" data-languageSpecificText="cpp=array&lt;"></span>Object<span id="LST5C828EFE_1" data-languageSpecificText="cpp=&gt;|cs=[]|vb=()|nu=[]|fs=[]"></span>)</a> and <a href="M_KGySoft_Reflection_PropertyAccessor_Set_2.htm">Set(Object, Object, <span id="LST5C828EFE_2" data-languageSpecificText="cpp=array&lt;"></span>Object<span id="LST5C828EFE_3" data-languageSpecificText="cpp=&gt;|cs=[]|vb=()|nu=[]|fs=[]"></span>)</a> methods can be used to get or set the property in general cases.
+            These methods can be used for any properties, including indexed ones.</p><p>The other non-generic <a href="Overload_KGySoft_Reflection_PropertyAccessor_Get.htm">Get</a> and <a href="Overload_KGySoft_Reflection_PropertyAccessor_Set.htm">Set</a>
+            overloads can be used for simple properties or for indexers with one index parameter.</p><p>If you know the property type at compile time, then you can use the generic <a href="M_KGySoft_Reflection_PropertyAccessor_GetStaticValue__1.htm">GetStaticValue</a>/<a href="M_KGySoft_Reflection_PropertyAccessor_SetStaticValue__1.htm">SetStaticValue</a>
+            methods for static properties. If you know also the instance type (and the index parameter for indexers), then
+            the <a href="Overload_KGySoft_Reflection_PropertyAccessor_GetInstanceValue.htm">GetInstanceValue</a>/<a href="Overload_KGySoft_Reflection_PropertyAccessor_SetInstanceValue.htm">SetInstanceValue</a>
+            methods can be used to access instance properties with better performance. These generic methods can be used for properties with no more than one index parameter.</p><p>The first call of these methods are slower because the delegates are generated on the first access, but further calls are much faster.</p><p>The already obtained accessors are cached so subsequent <a href="M_KGySoft_Reflection_PropertyAccessor_GetAccessor.htm">GetAccessor</a> calls return the already created accessors unless
+            they were dropped out from the cache, which can store about 8000 elements.</p><article class="message is-info"><div class="message-header"><p><span class="icon"><i class="fa fa-info-circle"></i></span>  Note</p></div><div class="message-body">If you want to access a property by name rather than by a <a href="https://learn.microsoft.com/dotnet/api/system.reflection.propertyinfo" target="_blank" rel="noopener noreferrer">PropertyInfo</a>, then you can use the <a href="Overload_KGySoft_Reflection_Reflector_SetProperty.htm">SetProperty</a>
+            and <a href="Overload_KGySoft_Reflection_Reflector_SetProperty.htm">GetProperty</a> methods in the <a href="T_KGySoft_Reflection_Reflector.htm">Reflector</a> class, which have some overloads with a <span class="code">propertyName</span> parameter.</div></article><article class="message is-warning"><div class="message-header"><p><span class="icon"><i class="fa fa-warning"></i></span>  Caution</p></div><div class="message-body">The getter/setter methods of this class in the .NET Standard 2.0 version throw a <a href="https://learn.microsoft.com/dotnet/api/system.platformnotsupportedexception" target="_blank" rel="noopener noreferrer">PlatformNotSupportedException</a>
+            for <span class="keyword">ref</span> properties. You need to reference the .NET Standard 2.1 build or any .NET Framework or .NET Core/.NET builds to support <span class="keyword">ref</span> properties.</div></article></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Examples</h2><div id="IDCCSection">
+            The following example compares the <span class="selflink">PropertyAccessor</span> class with <a href="https://learn.microsoft.com/dotnet/api/system.reflection.propertyinfo" target="_blank" rel="noopener noreferrer">PropertyInfo</a> on .NET 8 and .NET Framework 4.8 platforms.
+            <div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-C#">using System;
+using System.Reflection;
+using System.Runtime.Versioning;
+
+using KGySoft.Diagnostics;
+using KGySoft.Reflection;
+
+class Example
+{
+    private class TestClass
+    {
+        public int TestProperty { get; set; }
+    }
+
+    private static string PlatformName =&gt; ((TargetFrameworkAttribute)Attribute.GetCustomAttribute(Assembly.GetExecutingAssembly(),
+        typeof(TargetFrameworkAttribute))).FrameworkDisplayName;
+
+    static void Main(string[] args)
+    {
+        var instance = new TestClass();
+        PropertyInfo property = instance.GetType().GetProperty(nameof(TestClass.TestProperty));
+        PropertyAccessor accessor = PropertyAccessor.GetAccessor(property);
+
+        new PerformanceTest { TestName = $"Set Property - {PlatformName}", Iterations = 1_000_000 }
+            .AddCase(() =&gt; instance.TestProperty = 1, "Direct set")
+            .AddCase(() =&gt; property.SetValue(instance, 1), "System.Reflection.PropertyInfo.SetValue")
+            .AddCase(() =&gt; accessor.Set(instance, 1), "PropertyAccessor.Set")
+            .AddCase(() =&gt; accessor.SetInstanceValue(instance, 1), "PropertyAccessor.SetInstanceValue&lt;,&gt;")
+            .DoTest()
+            .DumpResults(Console.Out);
+
+        new PerformanceTest&lt;int&gt; { TestName = $"Get Property - {PlatformName}", Iterations = 1_000_000 }
+            .AddCase(() =&gt; instance.TestProperty, "Direct get")
+            .AddCase(() =&gt; (int)property.GetValue(instance), "System.Reflection.PropertyInfo.GetValue")
+            .AddCase(() =&gt; (int)accessor.Get(instance), "PropertyAccessor.Get")
+            .AddCase(() =&gt; accessor.GetInstanceValue&lt;TestClass, int&gt;(instance), "PropertyAccessor.GetInstanceValue&lt;,&gt;")
+            .DoTest()
+            .DumpResults(Console.Out);
+    }
+}
+
+// This code example produces a similar output to these ones:
+
+// ==[Set Property - .NET 8.0 Results]================================================
+// Iterations: 1,000,000
+// Warming up: Yes
+// Test cases: 4
+// Calling GC.Collect: Yes
+// Forced CPU Affinity: No
+// Cases are sorted by time (quickest first)
+// --------------------------------------------------
+// 1. Direct set: average time: 3.02 ms
+// 2. PropertyAccessor.SetInstanceValue&lt;,&gt;: average time: 4.70 ms (+1.67 ms / 155.43%)
+// 3. PropertyAccessor.Set: average time: 11.60 ms (+8.58 ms / 384.08%)
+// 4. System.Reflection.PropertyInfo.SetValue: average time: 25.79 ms (+22.77 ms / 853.68%)
+// 
+// ==[Get Property - .NET 8.0 Results]================================================
+// Iterations: 1,000,000
+// Warming up: Yes
+// Test cases: 4
+// Calling GC.Collect: Yes
+// Forced CPU Affinity: No
+// Cases are sorted by time (quickest first)
+// --------------------------------------------------
+// 1. Direct get: average time: 2.86 ms
+// 2. PropertyAccessor.GetInstanceValue&lt;,&gt;: average time: 4.80 ms (+1.95 ms / 168.15%)
+// 3. PropertyAccessor.Get: average time: 11.56 ms (+8.71 ms / 404.98%)
+// 4. System.Reflection.PropertyInfo.GetValue: average time: 17.05 ms (+14.20 ms / 597.12%)
+
+// ==[Set Property - .NET Framework 4.8 Results]================================================
+// Iterations: 1,000,000
+// Warming up: Yes
+// Test cases: 4
+// Calling GC.Collect: Yes
+// Forced CPU Affinity: No
+// Cases are sorted by time (quickest first)
+// --------------------------------------------------
+// 1. Direct set: average time: 3.63 ms
+// 2. PropertyAccessor.SetInstanceValue&lt;,&gt;: average time: 12.05 ms (+8.42 ms / 331.91%)
+// 3. PropertyAccessor.Set: average time: 18.20 ms (+14.57 ms / 501.41%)
+// 4. System.Reflection.PropertyInfo.SetValue: average time: 186.50 ms (+182.87 ms / 5,137.78%)
+// 
+// ==[Get Property - .NET Framework 4.8 Results]================================================
+// Iterations: 1,000,000
+// Warming up: Yes
+// Test cases: 4
+// Calling GC.Collect: Yes
+// Forced CPU Affinity: No
+// Cases are sorted by time (quickest first)
+// --------------------------------------------------
+// 1. Direct get: average time: 3.51 ms
+// 2. PropertyAccessor.GetInstanceValue&lt;,&gt;: average time: 11.12 ms (+7.62 ms / 317.21%)
+// 3. PropertyAccessor.Get: average time: 15.01 ms (+11.50 ms / 428.04%)
+// 4. System.Reflection.PropertyInfo.GetValue: average time: 120.99 ms (+117.49 ms / 3,450.32%)</code></pre></div></div></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Properties</h2><div id="IDREASection"><table id="PropertyList" class="table is-hoverable"><tr><td><a href="P_KGySoft_Reflection_PropertyAccessor_CanRead.htm">CanRead</a></td><td>
+            Gets whether the property can be read (has get accessor).
+            </td></tr><tr><td><a href="P_KGySoft_Reflection_PropertyAccessor_CanWrite.htm">CanWrite</a></td><td>
+            Gets whether the property can be written (has set accessor or is a <span class="keyword">ref</span> property).
+            </td></tr><tr><td><a href="P_KGySoft_Reflection_MemberAccessor_MemberInfo.htm">MemberInfo</a></td><td>
+            Gets the reflection member info of the accessed member.
+            <br />(Inherited from <a href="T_KGySoft_Reflection_MemberAccessor.htm">MemberAccessor</a>)</td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Methods</h2><div id="IDHEASection"><table id="MethodList" class="table is-hoverable"><tr><td><a href="M_KGySoft_Reflection_MemberAccessor_Equals.htm">Equals</a></td><td>
+            Determines whether the specified <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a> is equal to the current <a href="T_KGySoft_Reflection_MemberAccessor.htm">MemberAccessor</a>.
+            <br />(Inherited from <a href="T_KGySoft_Reflection_MemberAccessor.htm">MemberAccessor</a>)</td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_Get.htm">Get(Object)</a></td><td>
+            Gets the value of the property with no index parameters.
+            For static properties the <span class="parameter">instance</span> parameter is omitted (can be <span class="keyword"><span id="LST5C828EFE_4" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>).
+            <br />See the <strong>Remarks</strong> section of the <a href="M_KGySoft_Reflection_PropertyAccessor_Get_2.htm">Get(Object, <span id="LST5C828EFE_5" data-languageSpecificText="cpp=array&lt;"></span>Object<span id="LST5C828EFE_6" data-languageSpecificText="cpp=&gt;|cs=[]|vb=()|nu=[]|fs=[]"></span>)</a> overload for details.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_Get_1.htm">Get(Object, Object)</a></td><td>
+            Gets the value of the property with one index parameter.
+            For static properties the <span class="parameter">instance</span> parameter is omitted (can be <span class="keyword"><span id="LST5C828EFE_7" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>).
+            <br />See the <strong>Remarks</strong> section of the <a href="M_KGySoft_Reflection_PropertyAccessor_Get_2.htm">Get(Object, <span id="LST5C828EFE_8" data-languageSpecificText="cpp=array&lt;"></span>Object<span id="LST5C828EFE_9" data-languageSpecificText="cpp=&gt;|cs=[]|vb=()|nu=[]|fs=[]"></span>)</a> overload for details.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_Get_2.htm">Get(Object, <span id="LST5C828EFE_10" data-languageSpecificText="cpp=array&lt;"></span>Object<span id="LST5C828EFE_11" data-languageSpecificText="cpp=&gt;|cs=[]|vb=()|nu=[]|fs=[]"></span>)</a></td><td>
+            Gets the value of the property.
+            For static properties the <span class="parameter">instance</span> parameter is omitted (can be <span class="keyword"><span id="LST5C828EFE_12" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>).
+            If the property is not an indexer, then <span class="parameter">indexParameters</span> parameter is omitted.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_GetAccessor.htm">GetAccessor</a></td><td>
+            Gets a <span class="selflink">PropertyAccessor</span> for the specified <span class="parameter">property</span>.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_MemberAccessor_GetHashCode.htm">GetHashCode</a></td><td>
+            Gets a hash code for the current <a href="T_KGySoft_Reflection_MemberAccessor.htm">MemberAccessor</a> instance.
+            <br />(Inherited from <a href="T_KGySoft_Reflection_MemberAccessor.htm">MemberAccessor</a>)</td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_GetInstanceValue__2.htm">GetInstanceValue<span id="LST5C828EFE_13" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TInstance, TProperty<span id="LST5C828EFE_14" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TInstance)</a></td><td>
+            Gets the strongly typed value of a non-indexed instance property in a reference type.
+            If the type of the property or the declaring instance is not known at compile time the non-generic <a href="Overload_KGySoft_Reflection_PropertyAccessor_Set.htm">Set</a> methods can be used.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_GetInstanceValue__2_1.htm">GetInstanceValue<span id="LST5C828EFE_15" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TInstance, TProperty<span id="LST5C828EFE_16" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TInstance<span id="LST5C828EFE_17" data-languageSpecificText="cpp=%"></span>)</a></td><td>
+            Gets the strongly typed value of a non-indexed instance property in a value type.
+            If the type of the property or the declaring instance is not known at compile time the non-generic <a href="Overload_KGySoft_Reflection_PropertyAccessor_Set.htm">Set</a> methods can be used.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_GetInstanceValue__3.htm">GetInstanceValue<span id="LST5C828EFE_18" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TInstance, TProperty, TIndex<span id="LST5C828EFE_19" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TInstance, TIndex)</a></td><td>
+            Gets the strongly typed value of a single-parameter indexed property in a reference type.
+            If the type of the property, the declaring instance or the index parameter is not known at compile time,
+            or the indexer has more than one parameter, then the non-generic <a href="Overload_KGySoft_Reflection_PropertyAccessor_Set.htm">Set</a> methods can be used.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_GetInstanceValue__3_1.htm">GetInstanceValue<span id="LST5C828EFE_20" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TInstance, TProperty, TIndex<span id="LST5C828EFE_21" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TInstance<span id="LST5C828EFE_22" data-languageSpecificText="cpp=%"></span>, TIndex)</a></td><td>
+            Gets the strongly typed value of a single-parameter indexed property in a value type.
+            If the type of the property, the declaring instance or the index parameter is not known at compile time,
+            or the indexer has more than one parameter, then the non-generic <a href="Overload_KGySoft_Reflection_PropertyAccessor_Set.htm">Set</a> methods can be used.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_GetStaticValue__1.htm">GetStaticValue<span id="LST5C828EFE_23" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TProperty<span id="LST5C828EFE_24" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span></a></td><td>
+            Gets the strongly typed value of a static property. If the type of the property is not known at compile time
+            the non-generic <a href="Overload_KGySoft_Reflection_PropertyAccessor_Set.htm">Set</a> methods can be used.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_Set.htm">Set(Object, Object)</a></td><td>
+            Sets the property with no index parameters.
+            For static properties the <span class="parameter">instance</span> parameter is omitted (can be <span class="keyword"><span id="LST5C828EFE_25" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>).
+            <br />See the <strong>Remarks</strong> section of the <a href="M_KGySoft_Reflection_PropertyAccessor_Set_2.htm">Set(Object, Object, <span id="LST5C828EFE_26" data-languageSpecificText="cpp=array&lt;"></span>Object<span id="LST5C828EFE_27" data-languageSpecificText="cpp=&gt;|cs=[]|vb=()|nu=[]|fs=[]"></span>)</a> overload for details.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_Set_1.htm">Set(Object, Object, Object)</a></td><td>
+            Sets the property with one index parameter.
+            For static properties the <span class="parameter">instance</span> parameter is omitted (can be <span class="keyword"><span id="LST5C828EFE_28" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>).
+            <br />See the <strong>Remarks</strong> section of the <a href="M_KGySoft_Reflection_PropertyAccessor_Set_2.htm">Set(Object, Object, <span id="LST5C828EFE_29" data-languageSpecificText="cpp=array&lt;"></span>Object<span id="LST5C828EFE_30" data-languageSpecificText="cpp=&gt;|cs=[]|vb=()|nu=[]|fs=[]"></span>)</a> overload for details.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_Set_2.htm">Set(Object, Object, <span id="LST5C828EFE_31" data-languageSpecificText="cpp=array&lt;"></span>Object<span id="LST5C828EFE_32" data-languageSpecificText="cpp=&gt;|cs=[]|vb=()|nu=[]|fs=[]"></span>)</a></td><td>
+            Sets the property.
+            For static properties the <span class="parameter">instance</span> parameter is omitted (can be <span class="keyword"><span id="LST5C828EFE_33" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>).
+            If the property is not an indexer, then <span class="parameter">indexParameters</span> parameter is omitted.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_SetInstanceValue__2_1.htm">SetInstanceValue<span id="LST5C828EFE_34" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TInstance, TProperty<span id="LST5C828EFE_35" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TInstance<span id="LST5C828EFE_36" data-languageSpecificText="cpp=%"></span>, TProperty)</a></td><td>
+            Sets the strongly typed value of a non-indexed instance property in a value type. If the type of the property or the declaring instance is not
+            known at compile time the non-generic <a href="Overload_KGySoft_Reflection_PropertyAccessor_Set.htm">Set</a> methods can be used.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_SetInstanceValue__2.htm">SetInstanceValue<span id="LST5C828EFE_37" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TInstance, TProperty<span id="LST5C828EFE_38" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TInstance, TProperty)</a></td><td>
+            Sets the strongly typed value of a non-indexed instance property in a reference type. If the type of the property or the declaring instance is not
+            known at compile time the non-generic <a href="Overload_KGySoft_Reflection_PropertyAccessor_Set.htm">Set</a> methods can be used.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_SetInstanceValue__3_1.htm">SetInstanceValue<span id="LST5C828EFE_39" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TInstance, TProperty, TIndex<span id="LST5C828EFE_40" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TInstance<span id="LST5C828EFE_41" data-languageSpecificText="cpp=%"></span>, TProperty, TIndex)</a></td><td>
+            Sets the strongly typed value of a single-parameter indexed property in a value type. If the type of the property,
+            the declaring instance or the index parameter is not known at compile time, or the indexer has more than one parameter, then the
+            non-generic <a href="Overload_KGySoft_Reflection_PropertyAccessor_Set.htm">Set</a> methods can be used.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_SetInstanceValue__3.htm">SetInstanceValue<span id="LST5C828EFE_42" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TInstance, TProperty, TIndex<span id="LST5C828EFE_43" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(TInstance, TProperty, TIndex)</a></td><td>
+            Sets the strongly typed value of a single-parameter indexed property in a reference type. If the type of the property, the declaring instance or the index parameter is not
+            known at compile time, or the indexer has more than one parameter, then the
+            non-generic <a href="Overload_KGySoft_Reflection_PropertyAccessor_Set.htm">Set</a> methods can be used.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_PropertyAccessor_SetStaticValue__1.htm">SetStaticValue<span id="LST5C828EFE_44" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TProperty<span id="LST5C828EFE_45" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span></a></td><td>
+            Sets the strongly typed value of a static property. If the type of the property is not known at compile time
+            the non-generic <a href="Overload_KGySoft_Reflection_PropertyAccessor_Set.htm">Set</a> methods can be used.
+            </td></tr><tr><td><a href="M_KGySoft_Reflection_MemberAccessor_ToString.htm">ToString</a></td><td>
+            Returns a <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a> that represents the current <a href="T_KGySoft_Reflection_MemberAccessor.htm">MemberAccessor</a>.
+            <br />(Inherited from <a href="T_KGySoft_Reflection_MemberAccessor.htm">MemberAccessor</a>)</td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Extension Methods</h2><div id="IDAEASection"><table id="ExtensionList" class="table is-hoverable"><tr><td><a href="M_KGySoft_CoreLibraries_ObjectExtensions_Convert.htm">Convert</a></td><td>
+            Converts an <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a> specified in the <span class="parameter">obj</span> parameter to the desired <span class="parameter">targetType</span>.
+            <br />See the <strong>Examples</strong> section of the generic <a href="M_KGySoft_CoreLibraries_ObjectExtensions_Convert__1.htm">Convert<span id="LST5C828EFE_46" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TTarget<span id="LST5C828EFE_47" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(Object, CultureInfo)</a> overload for an example.
+            <br />(Defined by <a href="T_KGySoft_CoreLibraries_ObjectExtensions.htm">ObjectExtensions</a>)</td></tr><tr><td><a href="M_KGySoft_CoreLibraries_ObjectExtensions_Convert__1.htm">Convert<span id="LST5C828EFE_48" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TTarget<span id="LST5C828EFE_49" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span></a></td><td>
+             Converts an <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a> specified in the <span class="parameter">obj</span> parameter to the desired <span class="parameter">TTarget</span>.
+             <br />(Defined by <a href="T_KGySoft_CoreLibraries_ObjectExtensions.htm">ObjectExtensions</a>)</td></tr><tr><td><a href="M_KGySoft_CoreLibraries_ObjectExtensions_In.htm">In</a></td><td>
+            Gets whether <span class="parameter">item</span> is among the elements of <span class="parameter">set</span>.
+            <br />See the <strong>Examples</strong> section of the generic <a href="M_KGySoft_CoreLibraries_ObjectExtensions_In__1_3.htm">In<span id="LST5C828EFE_50" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>T<span id="LST5C828EFE_51" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(T, <span id="LST5C828EFE_52" data-languageSpecificText="cpp=array&lt;"></span>T<span id="LST5C828EFE_53" data-languageSpecificText="cpp=&gt;|cs=[]|vb=()|nu=[]|fs=[]"></span>)</a> overload for an example.
+            <br />(Defined by <a href="T_KGySoft_CoreLibraries_ObjectExtensions.htm">ObjectExtensions</a>)</td></tr><tr><td><a href="M_KGySoft_CoreLibraries_ObjectExtensions_TryConvert_1.htm">TryConvert</a></td><td>
+            Tries to convert an <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a> specified in the <span class="parameter">obj</span> parameter to the desired <span class="parameter">targetType</span>.
+            <br />See the <strong>Examples</strong> section of the <a href="M_KGySoft_CoreLibraries_ObjectExtensions_Convert__1.htm">Convert<span id="LST5C828EFE_54" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TTarget<span id="LST5C828EFE_55" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(Object, CultureInfo)</a> method for a related example.
+            <br />(Defined by <a href="T_KGySoft_CoreLibraries_ObjectExtensions.htm">ObjectExtensions</a>)</td></tr><tr><td><a href="M_KGySoft_CoreLibraries_ObjectExtensions_TryConvert.htm">TryConvert</a></td><td>
+            Tries to convert an <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a> specified in the <span class="parameter">obj</span> parameter to the desired <span class="parameter">targetType</span>.
+            <br />See the <strong>Examples</strong> section of the <a href="M_KGySoft_CoreLibraries_ObjectExtensions_Convert__1.htm">Convert<span id="LST5C828EFE_56" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TTarget<span id="LST5C828EFE_57" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(Object, CultureInfo)</a> method for a related example.
+            <br />(Defined by <a href="T_KGySoft_CoreLibraries_ObjectExtensions.htm">ObjectExtensions</a>)</td></tr><tr><td><a href="M_KGySoft_CoreLibraries_ObjectExtensions_TryConvert__1_1.htm">TryConvert<span id="LST5C828EFE_58" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TTarget<span id="LST5C828EFE_59" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span></a></td><td>
+            Tries to convert an <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a> specified in the <span class="parameter">obj</span> parameter to the desired <span class="parameter">TTarget</span>.
+            <br />See the <strong>Examples</strong> section of the <a href="M_KGySoft_CoreLibraries_ObjectExtensions_Convert__1.htm">Convert<span id="LST5C828EFE_60" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TTarget<span id="LST5C828EFE_61" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(Object, CultureInfo)</a> method for a related example.
+            <br />(Defined by <a href="T_KGySoft_CoreLibraries_ObjectExtensions.htm">ObjectExtensions</a>)</td></tr><tr><td><a href="M_KGySoft_CoreLibraries_ObjectExtensions_TryConvert__1.htm">TryConvert<span id="LST5C828EFE_62" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TTarget<span id="LST5C828EFE_63" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span></a></td><td>
+            Tries to convert an <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a> specified in the <span class="parameter">obj</span> parameter to the desired <span class="parameter">TTarget</span>.
+            <br />See the <strong>Examples</strong> section of the <a href="M_KGySoft_CoreLibraries_ObjectExtensions_Convert__1.htm">Convert<span id="LST5C828EFE_64" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>TTarget<span id="LST5C828EFE_65" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>(Object, CultureInfo)</a> method for a related example.
+            <br />(Defined by <a href="T_KGySoft_CoreLibraries_ObjectExtensions.htm">ObjectExtensions</a>)</td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>See Also</h2><div id="seeAlsoSection"><h4>Reference</h4><div><a href="N_KGySoft_Reflection.htm">KGySoft.Reflection Namespace</a></div></div></div><div id="InThisArticleColumn" class="column is-hidden-mobile"><nav class="menu sticky is-hidden"><p class="menu-label"><strong>In This Article</strong></p><ul id="InThisArticleMenu" class="menu-list"><li><a class="quickLink">Definition</a></li><li><a class="quickLink">Remarks</a></li><li><a class="quickLink">Examples</a></li><li><a class="quickLink">Properties</a></li><li><a class="quickLink">Methods</a></li><li><a class="quickLink">Extension Methods</a></li><li><a class="quickLink">See Also</a></li></ul></nav></div></div></div><footer id="PageFooter" class="footer border-top py-3 fixedFooter"><div class="columns"><div id="FooterContent" class="column">Find the complete KGy SOFT Libraries documentation at the <a href="https://github.com/koszeggy/docs" target="_blank">KGy SOFT Docs</a> page.
+<br />GitHub Repository: <a href="https://github.com/koszeggy/KGySoft.CoreLibraries" target="_blank">https://github.com/koszeggy/KGySoft.CoreLibraries</a>
+<br />NuGet: <a href="https://www.nuget.org/packages/KGySoft.CoreLibraries" target="_blank">https://www.nuget.org/packages/KGySoft.CoreLibraries</a><p>Copyright © KGy SOFT. All rights reserved.</p> 
+				</div></div></footer></div><script>$(function(){
+SetDefaultLanguage("cs");
+LoadTocFile(null, null);
+InitializeQuickLinks();
+
+$(".toggleSection" ).click(function () {
+    SectionExpandCollapse(this);
+});
+
+$(".toggleSection").keypress(function () {
+    SectionExpandCollapseCheckKey(this, event)
+});
+hljs.highlightAll();
+});</script></body></html>

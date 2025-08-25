@@ -1,0 +1,128 @@
+﻿<!DOCTYPE html ><html lang="en-US"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="shortcut icon" href="../icons/favicon.ico" /><link rel="stylesheet" href="../css/bulma.css" /><link rel="stylesheet" href="../css/font-awesome.min.css" /><link rel="stylesheet" href="../css/presentationStyle.css" /><link rel="stylesheet" href="../css/vs.min.css" /><script src="../scripts/jquery-3.5.1.min.js"></script><script src="../scripts/clipboard.min.js"></script><script src="../scripts/highlight.min.js"></script><script src="../scripts/presentationStyle.js"></script><title>ICommand Interface</title><meta name="Title" content="ICommand" /><meta name="Help.Id" content="T:KGySoft.ComponentModel.ICommand" /><meta name="Help.ContentType" content="Reference" /><meta name="container" content="KGySoft.ComponentModel" /><meta name="guid" content="T_KGySoft_ComponentModel_ICommand" /><meta name="Description" content="Represents a command, which can be used to create a binding between an event of one or more sources and zero or more target objects. Can be used easily to bind events with targets with any technology. See the online help for examples." /><meta name="tocFile" content="../toc/IDD.xml" /></head><body><div class="fixedLayout"><div id="Header" class="fixedHeader"><div class="pageHeader level mb-0 py-2 px-4"><div id="TitleContainer" class="level-left"><div class="level-item"><a target="_blank" rel="noopener noreferrer" href="https://github.com/koszeggy/KGySoft.CoreLibraries"><img alt="KGy SOFT" style="height: 64px; width: 64px;" src="../icons/logo.png" /></a></div><div id="DocumentationTitle" class="level-item">KGy SOFT Core Libraries Help</div></div><div id="LangFilterSearchContainer" class="level-right"><div class="level-item"><div class="dropdown is-hoverable"><div class="dropdown-trigger"><button class="button" aria-haspopup="true" aria-controls="dropdown-menu"><span id="CurrentLanguage"></span><span class="icon is-small"><i class="fa fa-angle-down" aria-hidden="true"></i></span></button></div><div class="dropdown-menu" role="menu"><div id="LanguageSelections" class="dropdown-content"><a class="dropdown-item languageFilterItem" data-languageId="cs">C#</a><a class="dropdown-item languageFilterItem" data-languageId="vb">VB</a><a class="dropdown-item languageFilterItem" data-languageId="cpp">C++</a><a class="dropdown-item languageFilterItem" data-languageId="fs">F#</a></div></div></div></div><div class="level-item"><form id="SearchForm" action="#" onsubmit="TransferToSearchPage(); return false;"><div class="field"><div class="control has-icons-left"><input id="SearchTerms" class="input" type="text" maxlength="200" placeholder="Search" /><span class="icon is-small is-left"><i class="fa fa-search"></i></span><button id="SearchButton" type="submit" class="is-hidden"></button></div></div></form></div></div></div></div><div class="fixedContent"><nav class="breadcrumb my-1 px-2 border-bottom" role="navigation"><ul id="TopicBreadcrumbs" /></nav><div id="ContentContainer" class="columns pl-5 pr-5 fixedContent"><div id="ShowHideTOCColumn" class="column is-hidden-tablet"><a id="ShowHideTOC">Show/Hide TOC</a></div><div id="TOCColumn" class="column is-hidden-mobile"><nav class="toc"><ul id="TableOfContents" class="toc-menu" /></nav></div><div id="Resizer" class="is-hidden"></div><div id="TopicContent" class="column content is-7"><h1>ICommand Interface</h1><div class="summary">
+             Represents a command, which can be used to create a binding between an event of one or more sources and zero or more target objects. Can be used easily to bind
+             events with targets with any technology.
+             <div style="display: none;"><br />See the <a href="https://koszeggy.github.io/docs/corelibraries/html/T_KGySoft_ComponentModel_ICommand.htm">online help</a> for examples.</div></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Definition</h2><div id="IDBSection"><strong>Namespace:</strong> <a href="N_KGySoft_ComponentModel.htm">KGySoft.ComponentModel</a><br /><strong>Assembly:</strong> KGySoft.CoreLibraries (in KGySoft.CoreLibraries.dll) Version: 10.0.0<div class="codeSnippet" data-codeSnippetLanguage="cs"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">interface</span> <span class="identifier">ICommand</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="vb"><div class="codeHeader"><span class="codeHeaderTitle">VB</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-vb"><span class="keyword">Public</span> <span class="keyword">Interface</span> <span class="identifier">ICommand</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="cpp"><div class="codeHeader"><span class="codeHeaderTitle">C++</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cpp"><span class="keyword">public</span> <span class="keyword">interface class</span> <span class="identifier">ICommand</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="fs"><div class="codeHeader"><span class="codeHeaderTitle">F#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-fs"><span class="keyword">type</span> <span class="identifier">ICommand</span> = <span class="keyword">interface</span> <span class="keyword">end</span></code></pre></div></div></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Remarks</h2><div id="IDBCSection"><p>Unlike the <a href="https://learn.microsoft.com/dotnet/api/system.windows.input.icommand" target="_blank" rel="noopener noreferrer">System.Windows.Input.ICommand</a> type, this <span class="selflink">ICommand</span> represents a stateless
+             command so the implementations are best to be accessed via static members. The command states (such as <span class="code">Enabled</span> or any other status) belong to
+             the created binding represented by the <a href="T_KGySoft_ComponentModel_ICommandBinding.htm">ICommandBinding</a> interface and can be accessed by the <a href="P_KGySoft_ComponentModel_ICommandBinding_State.htm">ICommandBinding.State</a> property,
+             which returns an <a href="T_KGySoft_ComponentModel_ICommandState.htm">ICommandState</a> instance.</p><p>To implement a command by using a delegate you can also choose one of the four pairs of predefined classes: <a href="T_KGySoft_ComponentModel_SimpleCommand.htm">SimpleCommand</a>/<a href="T_KGySoft_ComponentModel_SimpleCommand_1.htm">SimpleCommand<span id="LSTB9E19A19_0" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TParam<span id="LSTB9E19A19_1" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a>,
+             <a href="T_KGySoft_ComponentModel_TargetedCommand_1.htm">TargetedCommand<span id="LSTB9E19A19_2" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TTarget<span id="LSTB9E19A19_3" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a>/<a href="T_KGySoft_ComponentModel_TargetedCommand_2.htm">TargetedCommand<span id="LSTB9E19A19_4" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TTarget, TParam<span id="LSTB9E19A19_5" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a>, <a href="T_KGySoft_ComponentModel_SourceAwareCommand_1.htm">SourceAwareCommand<span id="LSTB9E19A19_6" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TEventArgs<span id="LSTB9E19A19_7" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a>/<a href="T_KGySoft_ComponentModel_SourceAwareCommand_2.htm">SourceAwareCommand<span id="LSTB9E19A19_8" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TEventArgs, TParam<span id="LSTB9E19A19_9" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a>
+             and <a href="T_KGySoft_ComponentModel_SourceAwareTargetedCommand_2.htm">SourceAwareTargetedCommand<span id="LSTB9E19A19_10" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TEventArgs, TTarget<span id="LSTB9E19A19_11" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a>/<a href="T_KGySoft_ComponentModel_SourceAwareTargetedCommand_3.htm">SourceAwareTargetedCommand<span id="LSTB9E19A19_12" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TEventArgs, TTarget, TParam<span id="LSTB9E19A19_13" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a> depending on whether the command is parameterized,
+             targets specific objects and behaves differently based on the source's state or event arguments.</p><p>A binding can be created by the <a href="Overload_KGySoft_ComponentModel_Command_CreateBinding.htm">Commands.CreateBinding</a> methods or by the <a href="T_KGySoft_ComponentModel_CommandBindingsCollection.htm">CommandBindingsCollection</a> class.
+             When a binding or a collection of bindings are disposed all the event subscriptions are released, which makes the cleanup really simple.</p></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Examples</h2><div id="IDCCSection"><article class="message is-info"><div class="message-header"><p><span class="icon"><i class="fa fa-info-circle"></i></span>  Tip</p></div><div class="message-body"><ul><li>Try also <a href="https://dotnetfiddle.net/7b0lFq" target="_blank">online</a>.</li><li>For a more detailed step-by-step guide see the <strong>Command Binding</strong> section at
+             the <a href="https://github.com/koszeggy/KGySoft.CoreLibraries#command-binding" target="_blank">Project Site</a>.</li></ul></div></article><p>The following examples demonstrate how to define different kind of commands:
+             <div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-C#">public static partial class MyCommands
+{
+    // A simple command with no target and ignored source: (assumes we have an ExitCode state)
+    public static ICommand CloseApplicationCommand =&gt;
+        new SimpleCommand(state =&gt; Environment.Exit((int)state["ExitCode"])); // or: .Exit(state.AsDynamic.ExitCode)
+
+    // A source aware command, which can access the source object and the triggering event data
+    public static ICommand LogMouseCommand =&gt;
+        new SourceAwareCommand&lt;MouseEventArgs&gt;(source =&gt; Debug.WriteLine($"Mouse coordinates: {source.EventArgs.X}; {source.EventArgs.Y}"));
+
+    // A targeted command (also demonstrates how to change the command state of another command):
+    public static ICommand ToggleCommandEnabled =&gt;
+        new TargetedCommand&lt;ICommandState&gt;((state, targetState) =&gt; targetState.Enabled = !targetState.Enabled);
+
+    // A source aware targeted command:
+    public static ICommand ProcessKeysCommand =&gt; new SourceAwareTargetedCommand&lt;KeyEventArgs, Control&gt;(OnProcessKeysCommand);
+
+    private static void OnProcessKeysCommand(ICommandSource&lt;KeyEventArgs&gt; source, Control target)
+    {
+        // do something with target by source.EventArgs
+    }
+}</code></pre></div></div></p><p>And a binding for a command can be created in an application, with any kind of UI, which uses events, or even without any UI: only event sources are needed.
+             <div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-C#">public class MyView : SomeViewBaseWithEvents // base can be a Window in WPF or a Form in WindowsForms or simply any component with events.
+{
+    private ICommandBinding exitBinding;
+
+    private CommandBindingsCollection commandBindings = new CommandBindingsCollection();
+
+    public MyView()
+    {
+        // ...some initialization of our View...
+
+        // Simplest case: using the CreateBinding extension on ICommand.
+        // Below we assume we have a menu item with a Click event.
+        // We set also the initial status. By adding the property state updater the
+        // states will be applied on the source as properties.
+        exitBinding = MyCommands.CloseApplicationCommand.CreateBinding(
+            new Dictionary&lt;string, object&gt;
+            {
+                { "Text", "Exit Application" },
+                { "ShortcutKeys", Keys.Alt | Keys.F4 },
+                { "ExitCode", 0 },
+            })
+           .AddStateUpdater(PropertyCommandStateUpdater.Updater)
+           .AddSource(menuItemExit, "Click");
+
+        // If we add the created bindings to a CommandBindingsCollection, then all of them can be disposed at once by disposing the collection.
+        commandBindings.Add(exitBinding);
+
+        // We can create a binding by the Add methods of the collection, too:
+        // As we added the property state updater to the exitBinding the menuItemExit.Enabled property will reflect the command state.
+        var toggleEnabledBinding = commandBindings.Add(MyCommands.ToggleCommandEnabledCommand, buttonToggle, "Click", exitBinding.State);
+
+        // The line above can be written by a more descriptive fluent syntax (and that's how multiple sources can be added):
+        var toggleEnabledBinding = commandBindings.Add(MyCommands.ToggleCommandEnabledCommand)
+            .AddSource(buttonToggle, nameof(Button.Click))
+            .AddTarget(exitBinding.State);
+
+        // If we set the state of a binding with a property updater it will be applied for all sources (only if a matching property exists):
+        exitBinding.State["Text"] = "A new text for the exit command";
+
+        // Or as dynamic:
+        toggleEnabledBinding.State.AsDynamic.Text = "A new text for the exit command";
+    }
+
+    protected override Dispose(bool disposing)
+    {
+         // disposing a CommandBindingsCollection will release all of the internal event subscriptions at once
+        if (disposing)
+            commandBindings.Dispose();
+
+        base.Dispose(disposing);
+    }
+}</code></pre></div></div></p><p>
+             Commands can also have parameter, which is evaluated whenever the command is triggered:
+             <div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-C#">// A parameterized and targeted command:
+public static ICommand SetBackColorCommand =&gt;
+    new TargetedCommand&lt;Control, Color&gt;((target, value) =&gt; target.BackColor = value);
+
+// [...]
+
+// The parameter is evaluated only once whenever the command is triggered but SetBackColorCommand
+// will be invoked three times (once for each target) with the same parameter value.
+// It is recommended to specify the parameter callback before adding any sources to avoid the possible
+// issues if there is any chance that the source can be triggered before completing the initialization.
+commandBindings.Add(MyCommands.SetBackColorCommand)
+    .WithParameter(() =&gt; GetSomeColor(myViewModel.Severity)) // specifying a callback to return a parameter value
+    .AddSource(myViewModel, nameof(myViewModel.SeverityChanged)) // whatever source event
+    .AddTarget(this)
+    .AddTarget(panelInfo) // now multiple targets will be set by the same parameter
+    .AddTarget(buttonDoSomething);</code></pre></div></div></p></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Methods</h2><div id="IDDEASection"><table id="MethodList" class="table is-hoverable"><tr><td><a href="M_KGySoft_ComponentModel_ICommand_Execute.htm">Execute</a></td><td>
+            Executes the command invoked by the specified <span class="parameter">source</span> for the specified <span class="parameter">target</span>.
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Extension Methods</h2><div id="IDAEASection"><table id="ExtensionList" class="table is-hoverable"><tr><td><a href="M_KGySoft_ComponentModel_Command_CreateBinding.htm">CreateBinding</a></td><td>
+            Creates a binding for a <span class="parameter">command</span> without any sources and targets. At least one source must be added by the <a href="M_KGySoft_ComponentModel_ICommandBinding_AddSource.htm">ICommandBinding.AddSource</a> method to make the command invokable.
+            Targets can be added by the <a href="M_KGySoft_ComponentModel_ICommandBinding_AddTarget_1.htm">ICommandBinding.AddTarget</a> method.
+            <br />(Defined by <a href="T_KGySoft_ComponentModel_Command.htm">Command</a>)</td></tr><tr><td><a href="M_KGySoft_ComponentModel_Command_CreateBinding_2.htm">CreateBinding</a></td><td>
+            Creates a binding for a <span class="parameter">command</span> using the specified <span class="parameter">source</span>, <span class="parameter">eventName</span> and <span class="parameter">targets</span>.
+            <br />(Defined by <a href="T_KGySoft_ComponentModel_Command.htm">Command</a>)</td></tr><tr><td><a href="M_KGySoft_ComponentModel_Command_CreateBinding_1.htm">CreateBinding</a></td><td>
+            Creates a binding for a <span class="parameter">command</span> using the specified <span class="parameter">source</span>, <span class="parameter">eventName</span> and <span class="parameter">targets</span> as well as the optionally provided initial state of the binding.
+            <br />(Defined by <a href="T_KGySoft_ComponentModel_Command.htm">Command</a>)</td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>See Also</h2><div id="seeAlsoSection"><h4>Reference</h4><div><a href="N_KGySoft_ComponentModel.htm">KGySoft.ComponentModel Namespace</a></div><div><a href="T_KGySoft_ComponentModel_ICommandBinding.htm">ICommandBinding</a></div><div><a href="T_KGySoft_ComponentModel_CommandBindingsCollection.htm">CommandBindingsCollection</a></div><div><a href="T_KGySoft_ComponentModel_ICommandState.htm">ICommandState</a></div><div><a href="T_KGySoft_ComponentModel_SimpleCommand.htm">SimpleCommand</a></div><div><a href="T_KGySoft_ComponentModel_TargetedCommand_1.htm">TargetedCommand<span id="LSTB9E19A19_14" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TTarget<span id="LSTB9E19A19_15" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a></div><div><a href="T_KGySoft_ComponentModel_SourceAwareCommand_1.htm">SourceAwareCommand<span id="LSTB9E19A19_16" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TEventArgs<span id="LSTB9E19A19_17" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a></div><div><a href="T_KGySoft_ComponentModel_SourceAwareTargetedCommand_2.htm">SourceAwareTargetedCommand<span id="LSTB9E19A19_18" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TEventArgs, TTarget<span id="LSTB9E19A19_19" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a></div></div></div><div id="InThisArticleColumn" class="column is-hidden-mobile"><nav class="menu sticky is-hidden"><p class="menu-label"><strong>In This Article</strong></p><ul id="InThisArticleMenu" class="menu-list"><li><a class="quickLink">Definition</a></li><li><a class="quickLink">Remarks</a></li><li><a class="quickLink">Examples</a></li><li><a class="quickLink">Methods</a></li><li><a class="quickLink">Extension Methods</a></li><li><a class="quickLink">See Also</a></li></ul></nav></div></div></div><footer id="PageFooter" class="footer border-top py-3 fixedFooter"><div class="columns"><div id="FooterContent" class="column">Find the complete KGy SOFT Libraries documentation at the <a href="https://github.com/koszeggy/docs" target="_blank">KGy SOFT Docs</a> page.
+<br />GitHub Repository: <a href="https://github.com/koszeggy/KGySoft.CoreLibraries" target="_blank">https://github.com/koszeggy/KGySoft.CoreLibraries</a>
+<br />NuGet: <a href="https://www.nuget.org/packages/KGySoft.CoreLibraries" target="_blank">https://www.nuget.org/packages/KGySoft.CoreLibraries</a><p>Copyright © KGy SOFT. All rights reserved.</p> 
+				</div></div></footer></div><script>$(function(){
+SetDefaultLanguage("cs");
+LoadTocFile(null, null);
+InitializeQuickLinks();
+
+$(".toggleSection" ).click(function () {
+    SectionExpandCollapse(this);
+});
+
+$(".toggleSection").keypress(function () {
+    SectionExpandCollapseCheckKey(this, event)
+});
+hljs.highlightAll();
+});</script></body></html>

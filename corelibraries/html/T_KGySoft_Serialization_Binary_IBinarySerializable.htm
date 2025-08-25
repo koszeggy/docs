@@ -1,0 +1,186 @@
+﻿<!DOCTYPE html ><html lang="en-US"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="shortcut icon" href="../icons/favicon.ico" /><link rel="stylesheet" href="../css/bulma.css" /><link rel="stylesheet" href="../css/font-awesome.min.css" /><link rel="stylesheet" href="../css/presentationStyle.css" /><link rel="stylesheet" href="../css/vs.min.css" /><script src="../scripts/jquery-3.5.1.min.js"></script><script src="../scripts/clipboard.min.js"></script><script src="../scripts/highlight.min.js"></script><script src="../scripts/presentationStyle.js"></script><title>IBinarySerializable Interface</title><meta name="Title" content="IBinarySerializable" /><meta name="Help.Id" content="T:KGySoft.Serialization.Binary.IBinarySerializable" /><meta name="Help.ContentType" content="Reference" /><meta name="container" content="KGySoft.Serialization.Binary" /><meta name="guid" content="T_KGySoft_Serialization_Binary_IBinarySerializable" /><meta name="Description" content="Makes possible quick and compact custom serialization of a class by and . See the online help for examples." /><meta name="tocFile" content="../toc/IDJ.xml" /></head><body><div class="fixedLayout"><div id="Header" class="fixedHeader"><div class="pageHeader level mb-0 py-2 px-4"><div id="TitleContainer" class="level-left"><div class="level-item"><a target="_blank" rel="noopener noreferrer" href="https://github.com/koszeggy/KGySoft.CoreLibraries"><img alt="KGy SOFT" style="height: 64px; width: 64px;" src="../icons/logo.png" /></a></div><div id="DocumentationTitle" class="level-item">KGy SOFT Core Libraries Help</div></div><div id="LangFilterSearchContainer" class="level-right"><div class="level-item"><div class="dropdown is-hoverable"><div class="dropdown-trigger"><button class="button" aria-haspopup="true" aria-controls="dropdown-menu"><span id="CurrentLanguage"></span><span class="icon is-small"><i class="fa fa-angle-down" aria-hidden="true"></i></span></button></div><div class="dropdown-menu" role="menu"><div id="LanguageSelections" class="dropdown-content"><a class="dropdown-item languageFilterItem" data-languageId="cs">C#</a><a class="dropdown-item languageFilterItem" data-languageId="vb">VB</a><a class="dropdown-item languageFilterItem" data-languageId="cpp">C++</a><a class="dropdown-item languageFilterItem" data-languageId="fs">F#</a></div></div></div></div><div class="level-item"><form id="SearchForm" action="#" onsubmit="TransferToSearchPage(); return false;"><div class="field"><div class="control has-icons-left"><input id="SearchTerms" class="input" type="text" maxlength="200" placeholder="Search" /><span class="icon is-small is-left"><i class="fa fa-search"></i></span><button id="SearchButton" type="submit" class="is-hidden"></button></div></div></form></div></div></div></div><div class="fixedContent"><nav class="breadcrumb my-1 px-2 border-bottom" role="navigation"><ul id="TopicBreadcrumbs" /></nav><div id="ContentContainer" class="columns pl-5 pr-5 fixedContent"><div id="ShowHideTOCColumn" class="column is-hidden-tablet"><a id="ShowHideTOC">Show/Hide TOC</a></div><div id="TOCColumn" class="column is-hidden-mobile"><nav class="toc"><ul id="TableOfContents" class="toc-menu" /></nav></div><div id="Resizer" class="is-hidden"></div><div id="TopicContent" class="column content is-7"><h1>IBinary<wbr />Serializable Interface</h1><div class="summary">
+             Makes possible quick and compact custom serialization of a class by <a href="T_KGySoft_Serialization_Binary_BinarySerializer.htm">BinarySerializer</a> and <a href="T_KGySoft_Serialization_Binary_BinarySerializationFormatter.htm">BinarySerializationFormatter</a>.
+             <div style="display: none;"><br />See the <a href="https://koszeggy.github.io/docs/corelibraries/html/T_KGySoft_Serialization_Binary_IBinarySerializable.htm">online help</a> for examples.</div></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Definition</h2><div id="IDBSection"><strong>Namespace:</strong> <a href="N_KGySoft_Serialization_Binary.htm">KGySoft.Serialization.Binary</a><br /><strong>Assembly:</strong> KGySoft.CoreLibraries (in KGySoft.CoreLibraries.dll) Version: 10.0.0<div class="codeSnippet" data-codeSnippetLanguage="cs"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">interface</span> <span class="identifier">IBinarySerializable</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="vb"><div class="codeHeader"><span class="codeHeaderTitle">VB</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-vb"><span class="keyword">Public</span> <span class="keyword">Interface</span> <span class="identifier">IBinarySerializable</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="cpp"><div class="codeHeader"><span class="codeHeaderTitle">C++</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cpp"><span class="keyword">public</span> <span class="keyword">interface class</span> <span class="identifier">IBinarySerializable</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="fs"><div class="codeHeader"><span class="codeHeaderTitle">F#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-fs"><span class="keyword">type</span> <span class="identifier">IBinarySerializable</span> = <span class="keyword">interface</span> <span class="keyword">end</span></code></pre></div></div></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Remarks</h2><div id="IDBCSection"><p>By this interface a class can be serialized into a compact byte array. Unlike in case of system serialization and <a href="https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable" target="_blank" rel="noopener noreferrer">ISerializable</a> implementations, saved data
+             does not have to contain a name based mapping. Thus the saved content can be more compact but this solution can be discouraged on very large object graphs
+             because the whole object has to be written into memory. In case of very large object hierarchies you might consider to implement <a href="https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable" target="_blank" rel="noopener noreferrer">ISerializable</a>
+             interface instead, which is also supported by <a href="T_KGySoft_Serialization_Binary_BinarySerializer.htm">BinarySerializer</a> and <a href="T_KGySoft_Serialization_Binary_BinarySerializationFormatter.htm">BinarySerializationFormatter</a>.
+             </p><p>If the implementer has a constructor with <span class="code">(<a href="T_KGySoft_Serialization_Binary_BinarySerializationOptions.htm">BinarySerializationOptions</a>, <a href="https://learn.microsoft.com/dotnet/api/system.array" target="_blank" rel="noopener noreferrer">byte[]</a>)</span> parameters, then it will be called
+             for deserialization. This makes possible to initialize read-only fields. If no such constructor exists, then the <a href="M_KGySoft_Serialization_Binary_IBinarySerializable_Deserialize.htm">Deserialize</a> method will be called. If the implementer has a parameterless constructor,
+             then it will be called before calling the <a href="M_KGySoft_Serialization_Binary_IBinarySerializable_Deserialize.htm">Deserialize</a> method; otherwise, no constructor will be used at all.</p><p>Methods decorated by <a href="https://learn.microsoft.com/dotnet/api/system.runtime.serialization.onserializingattribute" target="_blank" rel="noopener noreferrer">OnSerializingAttribute</a>, <a href="https://learn.microsoft.com/dotnet/api/system.runtime.serialization.onserializedattribute" target="_blank" rel="noopener noreferrer">OnSerializedAttribute</a>, <a href="https://learn.microsoft.com/dotnet/api/system.runtime.serialization.ondeserializingattribute" target="_blank" rel="noopener noreferrer">OnDeserializingAttribute</a> and <a href="https://learn.microsoft.com/dotnet/api/system.runtime.serialization.ondeserializedattribute" target="_blank" rel="noopener noreferrer">OnDeserializedAttribute</a> as well as calling <a href="https://learn.microsoft.com/dotnet/api/system.runtime.serialization.ideserializationcallback.ondeserialization" target="_blank" rel="noopener noreferrer">IDeserializationCallback.OnDeserialization</a> method
+             of implementers are fully supported also for <span class="selflink">IBinarySerializable</span> implementers. Attributes should be used on methods that have a single <a href="https://learn.microsoft.com/dotnet/api/system.runtime.serialization.streamingcontext" target="_blank" rel="noopener noreferrer">StreamingContext</a> parameter.</p></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Examples</h2><div id="IDCCSection">
+             Following example demonstrates the usage of the special constructor version.
+             <div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-C#">using System;
+using System.IO;
+using KGySoft.Serialization.Binary;
+
+// This is a simple sealed class that will never be derived
+public sealed class ExampleSimple : IBinarySerializable
+{
+    public int IntProp { get; }
+    public string StringProp { get; }
+
+    // this is the ordinary constructor
+    public ExampleSimple(int intValue, string stringValue)
+    {
+        IntProp = intValue;
+        StringProp = stringValue;
+    }
+
+    // this is the special constructor used by the deserializer
+    // if you have read-only fields you must implement this constructor
+    private ExampleSimple(BinarySerializationOptions options, byte[] serData)
+    {
+        using (BinaryReader reader = new BinaryReader(new MemoryStream(serData)))
+        {
+            IntProp = reader.ReadInt32();
+            bool isStringPropNull = reader.ReadBoolean();
+            StringProp = isStringPropNull ? null : reader.ReadString();
+        }
+    }
+
+    public byte[] Serialize(BinarySerializationOptions options)
+    {
+        MemoryStream ms = new MemoryStream();
+        using (BinaryWriter writer = new BinaryWriter(ms))
+        {
+            writer.Write(IntProp);
+            writer.Write(StringProp == null);
+            if (StringProp != null)
+                writer.Write(StringProp);
+        }
+        return ms.ToArray();
+    }
+
+    public void Deserialize(BinarySerializationOptions options, byte[] serData)
+    {
+        throw new InvalidOperationException("Will not be called because special constructor is implemented");
+    }
+}</code></pre></div></div>
+             The following example introduces a pattern that can be used for serialization and deserialization serializable base and derived classes
+             and with versioned content (optional fields):
+             <div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-C#">using System.IO;
+using KGySoft.Serialization.Binary;
+
+public class SerializableBase : IBinarySerializable
+{
+    public int IntProp { get; set; }
+    public string StringProp { get; set; }
+
+    private static int currentVersionBase = 1;
+
+    // this is the ordinary constructor
+    public SerializableBase(int intValue, string stringValue)
+    {
+        IntProp = intValue;
+        StringProp = stringValue;
+    }
+
+    // parameterless constructor: will be called on deserialization
+    // if exists and there is no special constructor
+    protected SerializableBase()
+    {
+    }
+
+    byte[] IBinarySerializable.Serialize(BinarySerializationOptions options)
+    {
+        MemoryStream ms = new MemoryStream();
+        using (BinaryWriter writer = new BinaryWriter(ms))
+        {
+            SerializeContent(writer);
+        }
+        return ms.ToArray();
+    }
+
+    void IBinarySerializable.Deserialize(BinarySerializationOptions options, byte[] serData)
+    {
+        using (BinaryReader reader = new BinaryReader(new MemoryStream(serData)))
+        {
+            DeserializeContent(reader);
+        }
+    }
+
+    protected virtual void SerializeContent(BinaryWriter writer)
+    {
+        writer.Write(currentVersionBase);
+        writer.Write(IntProp);
+        writer.Write(StringProp == null);
+        if (StringProp != null)
+            writer.Write(StringProp);
+    }
+
+    protected virtual void DeserializeContent(BinaryReader reader)
+    {
+        int version = reader.ReadInt32();
+        IntProp = reader.ReadInt32();
+        bool isStringPropNull = reader.ReadBoolean();
+        StringProp = isStringPropNull ? null : reader.ReadString();
+        // TODO: Read rest if version changes
+    }
+}
+
+public class SerializableDerived: SerializableBase
+{
+    public bool BoolProp { get; set; }
+
+    // This property is new in this class (optional content)
+    public int NewIntProp { get; set; }
+
+    private static int currentVersionDerived = 2;
+
+    // this is the ordinary constructor
+    public SerializableDerived(int intValue, string stringValue, bool boolValue)
+        : base(intValue, stringValue)
+    {
+        BoolProp = boolValue;
+    }
+
+    // parameterless constructor: will be called on deserialization
+    // if exists and there is no special constructor
+    protected SerializableDerived()
+        : base()
+    {
+    }
+
+    protected override void SerializeContent(BinaryWriter writer)
+    {
+        base.SerializeContent(writer);
+        writer.Write(currentVersionDerived);
+        writer.Write(BoolProp);
+        writer.Write(NewIntProp);
+    }
+
+    protected override void DeserializeContent(BinaryReader reader)
+    {
+        base.DeserializeContent(reader);
+        int version = reader.ReadInt32();
+        BoolProp = reader.ReadBoolean();
+        if (version &lt; 2)
+            return;
+        NewIntProp = reader.ReadInt32();
+    }
+}</code></pre></div></div><article class="message is-info"><div class="message-header"><p><span class="icon"><i class="fa fa-info-circle"></i></span>  Notes to Implementers</p></div><div class="message-body">
+             Of course the special constructor way can be used here, too.
+             Derived constructors should just call the base constructor, which should call <span class="code">DeserializeContent</span>.
+             In that case <strong>FxCop</strong> and <strong>ReSharper</strong> may emit a warning that
+             virtual method is called from a constructor but that is alright here because this is a clean initialization pattern.</div></article></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Methods</h2><div id="IDADASection"><table id="MethodList" class="table is-hoverable"><tr><td><a href="M_KGySoft_Serialization_Binary_IBinarySerializable_Deserialize.htm">Deserialize</a></td><td>
+            Deserializes the inner state of the object from a byte array. Called only when the implementer does not have a constructor with <span class="code">(<a href="T_KGySoft_Serialization_Binary_BinarySerializationOptions.htm">BinarySerializationOptions</a>, <a href="https://learn.microsoft.com/dotnet/api/system.array" target="_blank" rel="noopener noreferrer">byte[]</a>)</span> parameters.
+            Without such constructor parameterless constructor will be called if any (otherwise, no constructors will be executed). The special constructor should be used if the class has read-only fields to be restored.
+            </td></tr><tr><td><a href="M_KGySoft_Serialization_Binary_IBinarySerializable_Serialize.htm">Serialize</a></td><td>
+            Serializes the object into a byte array.
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>See Also</h2><div id="seeAlsoSection"><h4>Reference</h4><div><a href="N_KGySoft_Serialization_Binary.htm">KGySoft.Serialization.Binary Namespace</a></div></div></div><div id="InThisArticleColumn" class="column is-hidden-mobile"><nav class="menu sticky is-hidden"><p class="menu-label"><strong>In This Article</strong></p><ul id="InThisArticleMenu" class="menu-list"><li><a class="quickLink">Definition</a></li><li><a class="quickLink">Remarks</a></li><li><a class="quickLink">Examples</a></li><li><a class="quickLink">Methods</a></li><li><a class="quickLink">See Also</a></li></ul></nav></div></div></div><footer id="PageFooter" class="footer border-top py-3 fixedFooter"><div class="columns"><div id="FooterContent" class="column">Find the complete KGy SOFT Libraries documentation at the <a href="https://github.com/koszeggy/docs" target="_blank">KGy SOFT Docs</a> page.
+<br />GitHub Repository: <a href="https://github.com/koszeggy/KGySoft.CoreLibraries" target="_blank">https://github.com/koszeggy/KGySoft.CoreLibraries</a>
+<br />NuGet: <a href="https://www.nuget.org/packages/KGySoft.CoreLibraries" target="_blank">https://www.nuget.org/packages/KGySoft.CoreLibraries</a><p>Copyright © KGy SOFT. All rights reserved.</p> 
+				</div></div></footer></div><script>$(function(){
+SetDefaultLanguage("cs");
+LoadTocFile(null, null);
+InitializeQuickLinks();
+
+$(".toggleSection" ).click(function () {
+    SectionExpandCollapse(this);
+});
+
+$(".toggleSection").keypress(function () {
+    SectionExpandCollapseCheckKey(this, event)
+});
+hljs.highlightAll();
+});</script></body></html>
