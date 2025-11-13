@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html ><html lang="en-US"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="shortcut icon" href="../icons/favicon.ico" /><link rel="stylesheet" href="../css/bulma.css" /><link rel="stylesheet" href="../css/font-awesome.min.css" /><link rel="stylesheet" href="../css/presentationStyle.css" /><link rel="stylesheet" href="../css/vs.min.css" /><script src="../scripts/jquery-3.5.1.min.js"></script><script src="../scripts/clipboard.min.js"></script><script src="../scripts/highlight.min.js"></script><script src="../scripts/presentationStyle.js"></script><title>AnimatedGifConfiguration Properties</title><meta name="Title" content="Properties" /><meta name="Help.Id" content="Properties.T:KGySoft.Drawing.Imaging.AnimatedGifConfiguration" /><meta name="Help.ContentType" content="Reference" /><meta name="container" content="KGySoft.Drawing.Imaging" /><meta name="guid" content="Properties_T_KGySoft_Drawing_Imaging_AnimatedGifConfiguration" /><meta name="tocFile" content="../toc/IDAC.xml" /></head><body><div class="fixedLayout"><div id="Header" class="fixedHeader"><div class="pageHeader level mb-0 py-2 px-4"><div id="TitleContainer" class="level-left"><div class="level-item"><a target="_blank" rel="noopener noreferrer" href="https://github.com/koszeggy/KGySoft.Drawing"><img alt="KGy SOFT" style="height: 64px; width: 64px;" src="../icons/logo.png" /></a></div><div id="DocumentationTitle" class="level-item">KGy SOFT Drawing Libraries Help</div></div><div id="LangFilterSearchContainer" class="level-right"><div class="level-item"><div class="dropdown is-hoverable"><div class="dropdown-trigger"><button class="button" aria-haspopup="true" aria-controls="dropdown-menu"><span id="CurrentLanguage"></span><span class="icon is-small"><i class="fa fa-angle-down" aria-hidden="true"></i></span></button></div><div class="dropdown-menu" role="menu"><div id="LanguageSelections" class="dropdown-content"><a class="dropdown-item languageFilterItem" data-languageId="cs">C#</a><a class="dropdown-item languageFilterItem" data-languageId="vb">VB</a><a class="dropdown-item languageFilterItem" data-languageId="cpp">C++</a><a class="dropdown-item languageFilterItem" data-languageId="fs">F#</a></div></div></div></div><div class="level-item"><form id="SearchForm" action="#" onsubmit="TransferToSearchPage(); return false;"><div class="field"><div class="control has-icons-left"><input id="SearchTerms" class="input" type="text" maxlength="200" placeholder="Search" /><span class="icon is-small is-left"><i class="fa fa-search"></i></span><button id="SearchButton" type="submit" class="is-hidden"></button></div></div></form></div></div></div></div><div class="fixedContent"><nav class="breadcrumb my-1 px-2 border-bottom" role="navigation"><ul id="TopicBreadcrumbs" /></nav><div id="ContentContainer" class="columns pl-5 pr-5 fixedContent"><div id="ShowHideTOCColumn" class="column is-hidden-tablet"><a id="ShowHideTOC">Show/Hide TOC</a></div><div id="TOCColumn" class="column is-hidden-mobile"><nav class="toc"><ul id="TableOfContents" class="toc-menu" /></nav></div><div id="Resizer" class="is-hidden"></div><div id="TopicContent" class="column content is-7"><h1>Animated<wbr />Gif<wbr />Configuration Properties</h1><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Properties</h2><div id="IDADASection"><table id="PropertyList" class="table is-hoverable"><tr><td><a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_AllowClippedFrames.htm">AllowClippedFrames</a></td><td>
+            Gets or sets whether the encoder is allowed to add smaller actual frames than the <a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_Size.htm">Size</a> of the animation.
+            <br />Default value: <span class="keyword"><span id="LSTECDE6475_0" data-languageSpecificText="vb=True|nu=true"></span></span>.
+            <br />See also the <strong>Remarks</strong> section of the <a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_AllowDeltaFrames.htm">AllowDeltaFrames</a> property for more details.
+            </td></tr><tr><td><a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_AllowDeltaFrames.htm">AllowDeltaFrames</a></td><td>
+            Gets or sets whether it is allowed to encode only the changed region of a frame. In some circumstances the value of this property might be ignored.
+            <br />Default value: <span class="keyword"><span id="LSTECDE6475_1" data-languageSpecificText="vb=True|nu=true"></span></span>.
+            </td></tr><tr><td><a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_AnimationMode.htm">AnimationMode</a></td><td>
+            Gets or sets the looping mode of the animation.
+            <br />Default value: <a href="T_KGySoft_Drawing_Imaging_AnimationMode.htm">Repeat</a>.
+            </td></tr><tr><td><a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_DeltaTolerance.htm">DeltaTolerance</a></td><td>
+            Gets or sets the allowed maximum tolerance for detecting changes of consecutive frames when <a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_AllowDeltaFrames.htm">AllowDeltaFrames</a> is <span class="keyword"><span id="LSTECDE6475_2" data-languageSpecificText="vb=True|nu=true"></span></span>.
+            <br />Default value: 0.
+            </td></tr><tr><td><a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_Ditherer.htm">Ditherer</a></td><td>
+            Gets or sets an optional ditherer to be used when quantizing the frames.
+            <br />Default value: <span class="keyword"><span id="LSTECDE6475_3" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+            </td></tr><tr><td><a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_EncodeTransparentBorders.htm">EncodeTransparentBorders</a></td><td>
+            Gets or sets whether the transparent borders of the frames should be encoded as part of the frame.
+            <br />Default value: <span class="keyword"><span id="LSTECDE6475_4" data-languageSpecificText="vb=False|nu=false"></span></span>.
+            <br /><span class="tags"><span class="tag is-danger is-rounded">Obsolete</span></span></td></tr><tr><td><a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_Quantizer.htm">Quantizer</a></td><td>
+            Gets or sets an optional quantizer to be used for the frames. 
+            Using a non-<span class="keyword"><span id="LSTECDE6475_5" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span> value forces quantizing also the already indexed images.
+            Should use up to 256 colors; otherwise, the result might be quantized further with using the default system 8-bit palette.
+            <br />Default value: <span class="keyword"><span id="LSTECDE6475_6" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+            </td></tr><tr><td><a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_ReplaceZeroDelays.htm">ReplaceZeroDelays</a></td><td>
+            Gets or sets whether zero delay values are allowed in the result stream,
+            which is usually interpreted as 100 ms by most GIF decoders.
+            <br />Default value: <span class="keyword"><span id="LSTECDE6475_7" data-languageSpecificText="vb=True|nu=true"></span></span>.
+            </td></tr><tr><td><a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_ReportOverallProgress.htm">ReportOverallProgress</a></td><td>
+            Gets or sets whether to report overall and/or sub-task progress when encoding by <a href="M_KGySoft_Drawing_Imaging_GifEncoder_BeginEncodeAnimation.htm">GifEncoder.BeginEncodeAnimation</a>
+            and <a href="M_KGySoft_Drawing_Imaging_GifEncoder_EncodeAnimationAsync.htm">GifEncoder.EncodeAnimationAsync</a> methods and the <a href="https://koszeggy.github.io/docs/corelibraries/html/P_KGySoft_Threading_AsyncConfigBase_Progress.htm">AsyncConfigBase.Progress</a> property is set.
+            When <span class="keyword"><span id="LSTECDE6475_8" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>, then both are reported.
+            <br />Default value: <span class="keyword"><span id="LSTECDE6475_9" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+            </td></tr><tr><td><a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_Size.htm">Size</a></td><td>
+            Gets or sets the desired size of the result animation. If <span class="keyword"><span id="LSTECDE6475_10" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>, then size is determined by the first frame.
+            If set explicitly or the input frames can have different sizes, then <a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_SizeHandling.htm">SizeHandling</a> should also be set accordingly.
+            <br />Default value: <span class="keyword"><span id="LSTECDE6475_11" data-languageSpecificText="cpp=nullptr|vb=Nothing|nu=null"></span></span>.
+            </td></tr><tr><td><a href="P_KGySoft_Drawing_Imaging_AnimatedGifConfiguration_SizeHandling.htm">SizeHandling</a></td><td>
+            Gets or sets how possibly different input frame sizes are handled.
+            <br />Default value: <a href="T_KGySoft_Drawing_Imaging_AnimationFramesSizeHandling.htm">ErrorIfDiffers</a>.
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>See Also</h2><div id="seeAlsoSection"><h4>Reference</h4><div><a href="T_KGySoft_Drawing_Imaging_AnimatedGifConfiguration.htm">AnimatedGifConfiguration Class</a></div><div><a href="N_KGySoft_Drawing_Imaging.htm">KGySoft.Drawing.Imaging Namespace</a></div></div></div><div id="InThisArticleColumn" class="column is-hidden-mobile"><nav class="menu sticky is-hidden"><p class="menu-label"><strong>In This Article</strong></p><ul id="InThisArticleMenu" class="menu-list"><li><a class="quickLink">Properties</a></li><li><a class="quickLink">See Also</a></li></ul></nav></div></div></div><footer id="PageFooter" class="footer border-top py-3 fixedFooter"><div class="columns"><div id="FooterContent" class="column">Find the complete KGy SOFT Libraries documentation at the <a href="https://github.com/koszeggy/docs" target="_blank">KGy SOFT Docs</a> page.
+<br />GitHub Repository: <a href="https://github.com/koszeggy/KGySoft.Drawing" target="_blank">https://github.com/koszeggy/KGySoft.Drawing</a>
+<br />NuGet packages:
+<li>Core functionality: <a href="https://www.nuget.org/packages/KGySoft.Drawing.Core" target="_blank">KGySoft.Drawing.Core</a></li>
+<li>GDI+ support: <a href="https://www.nuget.org/packages/KGySoft.Drawing" target="_blank">KGySoft.Drawing</a></li>
+<li>WPF support: <a href="https://www.nuget.org/packages/KGySoft.Drawing.Wpf" target="_blank">KGySoft.Drawing.Wpf</a></li>
+<li>UWP support: <a href="https://www.nuget.org/packages/KGySoft.Drawing.Uwp" target="_blank">KGySoft.Drawing.Uwp</a></li>
+<li>WinUI support: <a href="https://www.nuget.org/packages/KGySoft.Drawing.WinUI" target="_blank">KGySoft.Drawing.WinUI</a></li>
+<li>SkiaSharp support: <a href="https://www.nuget.org/packages/KGySoft.Drawing.SkiaSharp" target="_blank">KGySoft.Drawing.SkiaSharp</a></li><p>Copyright © KGy SOFT. All rights reserved.</p> 
+				</div></div></footer></div><script>$(function(){
+SetDefaultLanguage("cs");
+LoadTocFile(null, null);
+InitializeQuickLinks();
+
+$(".toggleSection" ).click(function () {
+    SectionExpandCollapse(this);
+});
+
+$(".toggleSection").keypress(function () {
+    SectionExpandCollapseCheckKey(this, event)
+});
+});</script></body></html>
