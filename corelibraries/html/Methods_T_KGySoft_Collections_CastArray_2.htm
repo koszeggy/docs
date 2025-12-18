@@ -38,10 +38,13 @@
             Gets the reference to the element at the specified <span class="parameter">index</span> without any range check or validation.
             This method can even throw a <a href="https://learn.microsoft.com/dotnet/api/system.nullreferenceexception" target="_blank" rel="noopener noreferrer">NullReferenceException</a> if the <a href="P_KGySoft_Collections_CastArray_2_IsNull.htm">IsNull</a> property returns <span class="keyword"><span id="LST83A72895_59" data-languageSpecificText="vb=True|nu=true"></span></span>.
             To validate <span class="parameter">index</span> against <a href="P_KGySoft_Collections_CastArray_2_Length.htm">Length</a> use the <a href="M_KGySoft_Collections_CastArray_2_GetElementReference.htm">GetElementReference</a> method instead.
+            </td></tr><tr><td><a href="M_KGySoft_Collections_CastArray_2_GetElementUnaligned.htm">GetElementUnaligned</a></td><td>
+            Gets the element at the specified <span class="parameter">index</span> with assuming misalignment for primitive <span class="parameter">TTo</span> types.
             </td></tr><tr><td><a href="M_KGySoft_Collections_CastArray_2_GetElementUnsafe.htm">GetElementUnsafe</a></td><td>
             Gets the element at the specified <span class="parameter">index</span> without any range check or validation.
             This method can even throw a <a href="https://learn.microsoft.com/dotnet/api/system.nullreferenceexception" target="_blank" rel="noopener noreferrer">NullReferenceException</a> if the <a href="P_KGySoft_Collections_CastArray_2_IsNull.htm">IsNull</a> property returns <span class="keyword"><span id="LST83A72895_60" data-languageSpecificText="vb=True|nu=true"></span></span>.
             To validate <span class="parameter">index</span> against <a href="P_KGySoft_Collections_CastArray_2_Length.htm">Length</a> use the <a href="P_KGySoft_Collections_CastArray_2_Item.htm">indexer</a> instead.
+            If <span class="parameter">TTo</span> is a primitive type with misalignment, consider to use the <a href="M_KGySoft_Collections_CastArray_2_GetElementUnaligned.htm">GetElementUnaligned</a> method instead.
             </td></tr><tr><td><a href="M_KGySoft_Collections_CastArray_2_GetEnumerator.htm">GetEnumerator</a></td><td>
             Returns an enumerator that iterates through the items of this <a href="T_KGySoft_Collections_CastArray_2.htm">CastArray<span id="LST83A72895_61" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TFrom, TTo<span id="LST83A72895_62" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a>.
             </td></tr><tr><td><a href="M_KGySoft_Collections_CastArray_2_GetHashCode.htm">GetHashCode</a></td><td>
@@ -51,6 +54,8 @@
             This makes possible to use the <a href="T_KGySoft_Collections_CastArray_2.htm">CastArray<span id="LST83A72895_69" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TFrom, TTo<span id="LST83A72895_70" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a> in a <span class="keyword">fixed</span> statement.
             </td></tr><tr><td><a href="M_KGySoft_Collections_CastArray_2_IndexOf.htm">IndexOf</a></td><td>
             Determines the index of a specific item in this <a href="T_KGySoft_Collections_CastArray_2.htm">CastArray<span id="LST83A72895_71" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TFrom, TTo<span id="LST83A72895_72" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a>.
+            </td></tr><tr><td><a href="M_KGySoft_Collections_CastArray_2_SetElementUnaligned.htm">SetElementUnaligned</a></td><td>
+            Sets the element at the specified <span class="parameter">index</span> with assuming misalignment for primitive <span class="parameter">TTo</span> types.
             </td></tr><tr><td><a href="M_KGySoft_Collections_CastArray_2_SetElementUnsafe.htm">SetElementUnsafe</a></td><td>
             Sets the element at the specified <span class="parameter">index</span> without any range check or validation.
             This method can even throw a <a href="https://learn.microsoft.com/dotnet/api/system.nullreferenceexception" target="_blank" rel="noopener noreferrer">NullReferenceException</a> if the <a href="P_KGySoft_Collections_CastArray_2_IsNull.htm">IsNull</a> property returns <span class="keyword"><span id="LST83A72895_73" data-languageSpecificText="vb=True|nu=true"></span></span>.

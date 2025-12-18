@@ -10,10 +10,13 @@
             To validate the coordinates against <a href="P_KGySoft_Collections_CastArray3D_2_Length.htm">Length</a> use
             the <a href="M_KGySoft_Collections_CastArray3D_2_GetElementReference.htm">GetElementReference</a> method instead.
             Parameter order is the same as in case of a regular three-dimensional array.
+            </td></tr><tr><td><a href="M_KGySoft_Collections_CastArray3D_2_GetElementUnaligned.htm">GetElementUnaligned</a></td><td>
+            Gets the element at the specified indices with assuming misalignment for primitive <span class="parameter">TTo</span> types.
+            Parameter order is the same as in case of a regular two-dimensional array.
             </td></tr><tr><td><a href="M_KGySoft_Collections_CastArray3D_2_GetElementUnsafe.htm">GetElementUnsafe</a></td><td>
-            Gets the element at the specified indices without any range check or validation.
-            This method can even throw a <a href="https://learn.microsoft.com/dotnet/api/system.nullreferenceexception" target="_blank" rel="noopener noreferrer">NullReferenceException</a> if the <a href="P_KGySoft_Collections_CastArray3D_2_IsNull.htm">IsNull</a> property returns <span class="keyword"><span id="LST7FE790D_8" data-languageSpecificText="vb=True|nu=true"></span></span>.
+            Gets the element at the specified indices without any range check or validation. This method can even throw a <a href="https://learn.microsoft.com/dotnet/api/system.nullreferenceexception" target="_blank" rel="noopener noreferrer">NullReferenceException</a> if the <a href="P_KGySoft_Collections_CastArray3D_2_IsNull.htm">IsNull</a> property returns <span class="keyword"><span id="LST7FE790D_8" data-languageSpecificText="vb=True|nu=true"></span></span>.
             To validate the coordinates against <a href="P_KGySoft_Collections_CastArray3D_2_Length.htm">Length</a> use the appropriate <a href="P_KGySoft_Collections_CastArray3D_2_Item_2.htm">indexer</a> instead.
+            If <span class="parameter">TTo</span> is a primitive type with misalignment, consider to use the <a href="M_KGySoft_Collections_CastArray3D_2_GetElementUnaligned.htm">GetElementUnaligned</a> method instead.
             Parameter order is the same as in case of a regular three-dimensional array.
             </td></tr><tr><td><a href="M_KGySoft_Collections_CastArray3D_2_GetEnumerator.htm">GetEnumerator</a></td><td>
             Returns an enumerator that iterates through the items of this <a href="T_KGySoft_Collections_CastArray3D_2.htm">CastArray3D<span id="LST7FE790D_9" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TFrom, TTo<span id="LST7FE790D_10" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a>.
@@ -22,6 +25,9 @@
             <br />(Overrides <a href="https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode" target="_blank" rel="noopener noreferrer">ValueType<span id="LST7FE790D_13" data-languageSpecificText="cs=.|vb=.|cpp=::|nu=.|fs=."></span>GetHashCode<span id="LST7FE790D_14" data-languageSpecificText="cs=()|vb=|cpp=()|nu=()|fs=()"></span></a>)</td></tr><tr><td><a href="M_KGySoft_Collections_CastArray3D_2_GetPinnableReference.htm">GetPinnableReference</a></td><td>
             Returns a reference to the first element in this <a href="T_KGySoft_Collections_CastArray3D_2.htm">CastArray3D<span id="LST7FE790D_15" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TFrom, TTo<span id="LST7FE790D_16" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a>.
             This makes possible to use the <a href="T_KGySoft_Collections_CastArray3D_2.htm">CastArray3D<span id="LST7FE790D_17" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|nu=(|fs=&lt;'"></span>TFrom, TTo<span id="LST7FE790D_18" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|nu=)|fs=&gt;"></span></a> in a <span class="keyword">fixed</span> statement.
+            </td></tr><tr><td><a href="M_KGySoft_Collections_CastArray3D_2_SetElementUnaligned.htm">SetElementUnaligned</a></td><td>
+            Sets the element at the specified indices with assuming misalignment for primitive <span class="parameter">TTo</span> types.
+            Parameter order is the same as in case of a regular two-dimensional array.
             </td></tr><tr><td><a href="M_KGySoft_Collections_CastArray3D_2_SetElementUnsafe.htm">SetElementUnsafe</a></td><td>
             Sets the element at the specified indices without any range check or validation.
             This method can even throw a <a href="https://learn.microsoft.com/dotnet/api/system.nullreferenceexception" target="_blank" rel="noopener noreferrer">NullReferenceException</a> if the <a href="P_KGySoft_Collections_CastArray3D_2_IsNull.htm">IsNull</a> property returns <span class="keyword"><span id="LST7FE790D_19" data-languageSpecificText="vb=True|nu=true"></span></span>.

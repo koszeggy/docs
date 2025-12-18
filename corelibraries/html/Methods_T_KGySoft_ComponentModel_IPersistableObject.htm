@@ -9,9 +9,9 @@
             </td></tr><tr><td><a href="M_KGySoft_ComponentModel_IPersistableObject_GetProperties.htm">GetProperties</a></td><td>
             Gets a copy of the stored properties.
             </td></tr><tr><td><a href="M_KGySoft_ComponentModel_IPersistableObject_GetPropertyOrDefault__1.htm">GetPropertyOrDefault<span id="LST8E92CFF7_2" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>T<span id="LST8E92CFF7_3" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span></a></td><td>
-            Gets the specified property if it exists in the inner storage and has a compatibly type with <span class="parameter">T</span>; otherwise, returns <span class="parameter">defaultValue</span>.
+            Gets the specified property if it exists in the inner storage and has a compatible type with <span class="parameter">T</span>; otherwise, returns <span class="parameter">defaultValue</span>.
             </td></tr><tr><td><a href="M_KGySoft_ComponentModel_IPersistableObject_ReplaceProperties.htm">ReplaceProperties</a></td><td>
-            Replaces the properties of the <a href="T_KGySoft_ComponentModel_IPersistableObject.htm">IPersistableObject</a> with the provided new <span class="parameter">properties</span>. If contains less entries than the actually stored entries, then the difference will be removed from the <a href="T_KGySoft_ComponentModel_IPersistableObject.htm">IPersistableObject</a>.
+            Replaces the properties of the <a href="T_KGySoft_ComponentModel_IPersistableObject.htm">IPersistableObject</a> with the provided new <span class="parameter">properties</span>. If contains fewer entries than the actually stored entries, then the difference will be removed from the <a href="T_KGySoft_ComponentModel_IPersistableObject.htm">IPersistableObject</a>.
             </td></tr><tr><td><a href="M_KGySoft_ComponentModel_IPersistableObject_ResetProperty.htm">ResetProperty</a></td><td>
             Resets the property of the specified <span class="parameter">propertyName</span>, meaning, it will be removed from the underlying storage so the property getters will return the default value again and <a href="M_KGySoft_ComponentModel_IPersistableObject_TryGetPropertyValue.htm">TryGetPropertyValue</a> will return <span class="keyword"><span id="LST8E92CFF7_4" data-languageSpecificText="vb=False|nu=false"></span></span>.
             </td></tr><tr><td><a href="M_KGySoft_ComponentModel_IPersistableObject_SetProperties.htm">SetProperties</a></td><td>
@@ -21,8 +21,8 @@
             </td></tr><tr><td><a href="M_KGySoft_ComponentModel_IPersistableObject_TryGetPropertyValue.htm">TryGetPropertyValue</a></td><td>
             Tries to get the specified property from the inner storage.
             </td></tr><tr><td><a href="M_KGySoft_ComponentModel_IPersistableObject_TryReplaceProperty.htm">TryReplaceProperty</a></td><td>
-            Tries to the replace a property value. The replacement will succeed if the currently stored value equals to <span class="parameter">originalValue</span>.
-            Non-existing value can be represented by <a href="P_KGySoft_ComponentModel_ObservableObjectBase_MissingProperty.htm">MissingProperty</a> so the method supports also "try remove" and "try add" functionality.
+            Tries to replace a property value. The replacement will succeed if the currently stored value equals to <span class="parameter">originalValue</span>.
+            Non-existing value can be represented by <a href="P_KGySoft_ComponentModel_ObservableObjectBase_MissingProperty.htm">MissingProperty</a> so the method supports also "try to remove" and "try to add" functionality.
             </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Extension Methods</h2><div id="IDADASection"><table id="ExtensionList" class="table is-hoverable"><tr><td><a href="M_KGySoft_ComponentModel_Command_CreatePropertyBinding_1.htm">CreatePropertyBinding</a></td><td>
             Creates a special binding for the <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.inotifypropertychanged.propertychanged" target="_blank" rel="noopener noreferrer">PropertyChanged</a> event of the specified <span class="parameter">source</span>, which allows to update the
             specified <span class="parameter">targetPropertyName</span> in the <span class="parameter">targets</span>, when the property of <span class="parameter">sourcePropertyName</span> changes in the <span class="parameter">source</span>.

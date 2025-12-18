@@ -42,7 +42,7 @@
             <div style="display: none;"><br />See the <a href="https://koszeggy.github.io/docs/corelibraries/html/T_KGySoft_ComponentModel_ObservableBindingList_1.htm">online help</a> for a more detailed description.</div></td></tr><tr><td><a href="T_KGySoft_ComponentModel_ObservableObjectBase.htm">ObservableObjectBase</a></td><td>
              Provides a base class for component model classes, which can notify their consumer about property changes.
              </td></tr><tr><td><a href="T_KGySoft_ComponentModel_PersistableObjectBase.htm">PersistableObjectBase</a></td><td>
-            Provides a base class for component model classes, which provide a public access to their internal property storage located in the <a href="T_KGySoft_ComponentModel_ObservableObjectBase.htm">ObservableObjectBase</a> base class
+            Provides a base class for component model classes, which provide public access to their internal property storage located in the <a href="T_KGySoft_ComponentModel_ObservableObjectBase.htm">ObservableObjectBase</a> base class
             by implementing also the <a href="T_KGySoft_ComponentModel_IPersistableObject.htm">IPersistableObject</a> interface.
             <br />For details see the <strong>Remarks</strong> section.
             </td></tr><tr><td><a href="T_KGySoft_ComponentModel_PropertyChangedEventArgsExtensions.htm">PropertyChangedEventArgsExtensions</a></td><td>
@@ -113,7 +113,7 @@
             Represents source information about the command.
             <br />See the <strong>Remarks</strong> section of the <a href="T_KGySoft_ComponentModel_ICommand.htm">ICommand</a> interface for details and examples about commands.
             </td></tr><tr><td><a href="T_KGySoft_ComponentModel_ICommandState.htm">ICommandState</a></td><td>
-            Represents the states of a command for a specific command binding. When a state value is set (e.g. <a href="P_KGySoft_ComponentModel_ICommandState_Enabled.htm">Enabled</a>) it can be applied for all of the
+            Represents the states of a command for a specific command binding. When a state value is set (e.g. <a href="P_KGySoft_ComponentModel_ICommandState_Enabled.htm">Enabled</a>) it can be applied for all the
             command sources. By default, no application occurs but this can be overridden if an <a href="T_KGySoft_ComponentModel_ICommandStateUpdater.htm">ICommandStateUpdater</a> is added to the binding by the
             <a href="M_KGySoft_ComponentModel_ICommandBinding_AddStateUpdater.htm">ICommandBinding.AddStateUpdater</a> method.
             For example, if the command sources are UI elements (e.g. a button and a menu item), then the <a href="P_KGySoft_ComponentModel_ICommandState_Enabled.htm">Enabled</a>
